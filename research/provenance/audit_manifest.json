@@ -1,0 +1,17 @@
+{
+  "audit_date": "2026-11-14",
+  "drive_folder": "https://drive.google.com/drive/folders/1q76BxywMzF3_-AoRjSV70H0wwr9_7qJU",
+  "detailed_csv_drive_id": "17Phh-B3cOw5eW5YmhghtzAs2KTI_GvOy",
+  "inventory_csv_drive_id": "1IFaNdAAQJE0zvU2dXdeMW0PkP9KqNp9-",
+  "original_pdf_files": 47,
+  "unique_original_works": 45,
+  "added_sources": 15,
+  "canonical_records": 60,
+  "abdc_workbook_source": "https://abdc.edu.au/wp-content/uploads/2026/09/ABDC-JQL-2025-v3-210926.xlsx",
+  "abdc_download_sha256": "4d344d94da1811a274dfe758c5d9d6f055d1243e112d2266e763e477f65659c8",
+  "note": "Original CSVs are text exports with LF-normalized line endings and trailing line whitespace removed. SHA256 checksums identify saved exports, not original Drive binary files. No source PDF texts are committed.",
+  "original_exports_sha256": {
+    "literature_database_detailed.original.csv": "bf4e8db052d4703b6d1f8d3b0e599baaa85bfe702b64c97a9a5cd9801f5662fc",
+    "literature_inventory.original.csv": "54131841482f17bb3c1ae59f1ee024cee40bb113a71b3a8b5690b51e75ec0a8c"
+  }
+}
