@@ -1,0 +1,1114 @@
+{
+  "date": "2026-11-15",
+  "google_doc_url": "https://docs.google.com/document/d/1s7vF_r95kV74uKq9xjLfwRoY6KdF1FEP5KNSmNgEvpI/edit",
+  "structure_source": "https://docs.google.com/document/d/14tozLMSxRZ8dfbBSa05pp94SHDhkgEUw9Zx53qrAvAY/edit",
+  "language": "English, matching source outline",
+  "main_text_pages": 5,
+  "reference_pages": 2,
+  "reference_count": 16,
+  "citation_style": "APA 7 author-date and reference list",
+  "pdf_visual_review": "all 7 pages checked",
+  "results_section": false,
+  "empirical_results_reported": false,
+  "bibliographic_metadata": {
+    "D13": {
+      "title": [
+        "SmallMinesDS: A Multimodal Dataset for Mapping Artisanal and Small-Scale Gold Mines"
+      ],
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0007-5374-2031",
+          "authenticated-orcid": false,
+          "given": "Stella",
+          "family": "Ofori-Ampofo",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Chair of Data Science in Earth Observation, Technical University of Munich (TUM), Munich, Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Antony",
+          "family": "Zappacosta",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "German Aerospace Center (DLR), Remote Sensing Technology Institute, Wessling, Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1816-181X",
+          "authenticated-orcid": false,
+          "given": "Rıdvan Salih",
+          "family": "Kuzu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "German Aerospace Center (DLR), Remote Sensing Technology Institute, Wessling, Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Peter",
+          "family": "Schauer",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Industrieanlagen-Betriebsgesellschaft mbH (IABG), Ottobrunn, Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0549-6992",
+          "authenticated-orcid": false,
+          "given": "Martin",
+          "family": "Willberg",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Industrieanlagen-Betriebsgesellschaft mbH (IABG), Ottobrunn, Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8107-9096",
+          "authenticated-orcid": false,
+          "given": "Xiao Xiang",
+          "family": "Zhu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Chair of Data Science in Earth Observation, Technical University of Munich (TUM), Munich, Germany"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "IEEE Geoscience and Remote Sensing Letters"
+      ],
+      "volume": "22",
+      "issue": null,
+      "page": "1-5",
+      "article-number": null,
+      "DOI": "10.1109/lgrs.2025.3566356"
+    },
+    "E01": {
+      "title": [
+        "Polluting Industries and Agricultural Productivity: Evidence from Mining in Ghana"
+      ],
+      "author": [
+        {
+          "given": "Fernando M.",
+          "family": "Aragón",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Simon Fraser University"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Juan Pablo",
+          "family": "Rud",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Royal Holloway, University of London"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2015,
+            9,
+            21
+          ]
+        ]
+      },
+      "container-title": [
+        "The Economic Journal"
+      ],
+      "volume": "126",
+      "issue": "597",
+      "page": "1980-2011",
+      "article-number": null,
+      "DOI": "10.1111/ecoj.12244"
+    },
+    "E05": {
+      "title": [
+        "The Profits of Power: Land Rights and Agricultural Investment in Ghana"
+      ],
+      "author": [
+        {
+          "given": "Markus",
+          "family": "Goldstein",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Christopher",
+          "family": "Udry",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2008,
+            12
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2008,
+            12
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "Journal of Political Economy"
+      ],
+      "volume": "116",
+      "issue": "6",
+      "page": "981-1022",
+      "article-number": null,
+      "DOI": "10.1086/595561"
+    },
+    "E07": {
+      "title": [
+        "Agricultural Decisions after Relaxing Credit and Risk Constraints *"
+      ],
+      "author": [
+        {
+          "given": "Dean",
+          "family": "Karlan",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Robert",
+          "family": "Osei",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Isaac",
+          "family": "Osei-Akoto",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Christopher",
+          "family": "Udry",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2014,
+            2,
+            11
+          ]
+        ]
+      },
+      "container-title": [
+        "The Quarterly Journal of Economics"
+      ],
+      "volume": "129",
+      "issue": "2",
+      "page": "597-652",
+      "article-number": null,
+      "DOI": "10.1093/qje/qju002"
+    },
+    "E11": {
+      "title": [
+        "Socio-economic and environmental implications of Artisanal and Small-scale Mining (ASM) on agriculture and livelihoods"
+      ],
+      "author": [
+        {
+          "given": "George",
+          "family": "Ofosu",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Andreas",
+          "family": "Dittmann",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "David",
+          "family": "Sarpong",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "David",
+          "family": "Botchie",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            4
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2020,
+            4
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "Environmental Science &amp; Policy"
+      ],
+      "volume": "106",
+      "issue": null,
+      "page": "210-220",
+      "article-number": null,
+      "DOI": "10.1016/j.envsci.2020.02.005"
+    },
+    "E16": {
+      "title": [
+        "Do smallholder farmers benefit from sustainability standards? A systematic review and meta-analysis"
+      ],
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-9854-4150",
+          "authenticated-orcid": false,
+          "given": "Eva-Marie",
+          "family": "Meemken",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            9
+          ]
+        ]
+      },
+      "container-title": [
+        "Global Food Security"
+      ],
+      "volume": "26",
+      "issue": null,
+      "page": "100373",
+      "article-number": "100373",
+      "DOI": "10.1016/j.gfs.2020.100373"
+    },
+    "E17": {
+      "title": [
+        "Designing payments for environmental services in theory and practice: An overview of the issues"
+      ],
+      "author": [
+        {
+          "given": "Stefanie",
+          "family": "Engel",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Stefano",
+          "family": "Pagiola",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sven",
+          "family": "Wunder",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2008,
+            5
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2008,
+            5
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "Ecological Economics"
+      ],
+      "volume": "65",
+      "issue": "4",
+      "page": "663-674",
+      "article-number": null,
+      "DOI": "10.1016/j.ecolecon.2008.03.011"
+    },
+    "E19": {
+      "title": [
+        "Formalization without certification? Experimental evidence on property rights and investment"
+      ],
+      "author": [
+        {
+          "given": "Markus",
+          "family": "Goldstein",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Kenneth",
+          "family": "Houngbedji",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Florence",
+          "family": "Kondylis",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Michael",
+          "family": "O'Sullivan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Harris",
+          "family": "Selod",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            5
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2018,
+            5
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "Journal of Development Economics"
+      ],
+      "volume": "132",
+      "issue": null,
+      "page": "57-74",
+      "article-number": null,
+      "DOI": "10.1016/j.jdeveco.2017.12.008"
+    },
+    "E23": {
+      "title": [
+        "Consumption risk, technology adoption and poverty traps: Evidence from Ethiopia"
+      ],
+      "author": [
+        {
+          "given": "Stefan",
+          "family": "Dercon",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Luc",
+          "family": "Christiaensen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2011,
+            11
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2011,
+            11
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "Journal of Development Economics"
+      ],
+      "volume": "96",
+      "issue": "2",
+      "page": "159-173",
+      "article-number": null,
+      "DOI": "10.1016/j.jdeveco.2010.08.003"
+    },
+    "E24": {
+      "title": [
+        "Nonfarm income diversification and household livelihood strategies in rural Africa: concepts, dynamics, and policy implications"
+      ],
+      "author": [
+        {
+          "given": "C.B",
+          "family": "Barrett",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "T",
+          "family": "Reardon",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "P",
+          "family": "Webb",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2001,
+            8
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2001,
+            8
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "Food Policy"
+      ],
+      "volume": "26",
+      "issue": "4",
+      "page": "315-331",
+      "article-number": null,
+      "DOI": "10.1016/s0306-9192(01)00014-8"
+    },
+    "E25": {
+      "title": [
+        "Determinants of crop choice decisions under risk: A case study on the revival of cocoa farming in the Forest-Savannah transition zone of Ghana"
+      ],
+      "author": [
+        {
+          "given": "Ishmael",
+          "family": "Hashmiu",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Olivia",
+          "family": "Agbenyega",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Evans",
+          "family": "Dawoe",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            3
+          ]
+        ]
+      },
+      "container-title": [
+        "Land Use Policy"
+      ],
+      "volume": "114",
+      "issue": null,
+      "page": "105958",
+      "article-number": "105958",
+      "DOI": "10.1016/j.landusepol.2021.105958"
+    },
+    "E27": {
+      "title": [
+        "Adoption of climate-smart agriculture among smallholder cashew farmers in Jaman North, Ghana: Interventions, determinants, and barriers"
+      ],
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-6363-732X",
+          "authenticated-orcid": false,
+          "given": "Frank",
+          "family": "Baffour-Ata",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lawrence",
+          "family": "Guodaar",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Winifred Ayinpogbilla",
+          "family": "Atiah",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0007-4254-841X",
+          "authenticated-orcid": false,
+          "given": "Rebecca Naa Merley",
+          "family": "Larbi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            12
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            12
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "World Development Sustainability"
+      ],
+      "volume": "7",
+      "issue": null,
+      "page": "100256",
+      "article-number": "100256",
+      "DOI": "10.1016/j.wds.2025.100256"
+    },
+    "E29": {
+      "title": [
+        "Farming, small-scale mining and rural livelihoods in Sub-Saharan Africa: A critical overview"
+      ],
+      "author": [
+        {
+          "given": "Gavin",
+          "family": "Hilson",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2016,
+            4
+          ]
+        ]
+      },
+      "container-title": [
+        "The Extractive Industries and Society"
+      ],
+      "volume": "3",
+      "issue": "2",
+      "page": "547-563",
+      "article-number": null,
+      "DOI": "10.1016/j.exis.2016.02.003"
+    },
+    "E30": {
+      "title": [
+        "‘Agricultural Poverty’ and the Expansion of Artisanal Mining in Sub-Saharan Africa: Experiences from Southwest Mali and Southeast Ghana"
+      ],
+      "author": [
+        {
+          "given": "Gavin",
+          "family": "Hilson",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chris",
+          "family": "Garforth",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2012,
+            2,
+            3
+          ]
+        ]
+      },
+      "container-title": [
+        "Population Research and Policy Review"
+      ],
+      "volume": "31",
+      "issue": "3",
+      "page": "435-464",
+      "article-number": null,
+      "DOI": "10.1007/s11113-012-9229-6"
+    },
+    "E34": {
+      "title": [
+        "Cocoa production, farmlands, and the galamsey: Examining current and emerging trends in the ASM-agriculture nexus"
+      ],
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-8948-881X",
+          "authenticated-orcid": false,
+          "given": "Daniel",
+          "family": "Siaw",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "George",
+          "family": "Ofosu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "David",
+          "family": "Sarpong",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            7
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2023,
+            7
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "Journal of Rural Studies"
+      ],
+      "volume": "101",
+      "issue": null,
+      "page": "103044",
+      "article-number": "103044",
+      "DOI": "10.1016/j.jrurstud.2023.103044"
+    },
+    "E35": {
+      "title": [
+        "Downstream impacts of mines on agriculture in Africa"
+      ],
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-3562-3414",
+          "authenticated-orcid": false,
+          "given": "Lukas",
+          "family": "Vashold",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Gustav",
+          "family": "Pirich",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Maximilian",
+          "family": "Heinze",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-6642-2543",
+          "authenticated-orcid": false,
+          "given": "Nikolas",
+          "family": "Kuschnig",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            2
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            2
+          ]
+        ]
+      },
+      "published-online": null,
+      "container-title": [
+        "Journal of Development Economics"
+      ],
+      "volume": "179",
+      "issue": null,
+      "page": "103671",
+      "article-number": "103671",
+      "DOI": "10.1016/j.jdeveco.2025.103671"
+    }
+  }
+}

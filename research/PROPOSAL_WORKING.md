@@ -1,6 +1,8 @@
 # Mining exposure, agricultural dependence and sustainability participation in Ghana's cashew economy
 
-**Detailed working proposal — version 0.1, 14 November 2026**
+**Detailed working proposal — version 0.1 with literature intake update, 14 November 2026**
+
+**Literature update:** [HYPOTHESIS_EVIDENCE.md](HYPOTHESIS_EVIDENCE.md) incorporates the new uploaded PDFs (E16–E35 and newly available E05/E07/E11). It strengthens the conditional H2 mechanisms, retains competing H1 predictions and keeps RQ3 exploratory. Baffour-Ata et al. (2025; E27) already study cashew sustainability adoption in Jaman North: the regional contribution must concern the mining–cashew–participation intersection. The detailed sections below remain the initial working formulation pending joint content review.
 
 This is the content-development document for a PhD-level bioeconomics paper. It replaces the older proposal's framing for the present discussion, while preserving that document as historical work. It is deliberately organized around arguments, evidence and decisions rather than polished submission prose. The Google proposal document is not being edited. No household or geospatial data have been changed or reanalysed for this version.
 

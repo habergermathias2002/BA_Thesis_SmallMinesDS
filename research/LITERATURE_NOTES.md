@@ -725,3 +725,208 @@ Role: **recent_conservation_design** · Geography: Mexico · Review: `published_
 - Finding: stricter enrollment reduces deforestation relative to the standard contract while lowering compliance, illustrating a participation–effectiveness trade-off.
 - Use: recent evidence that program rules and opportunity costs matter, and that lower compliance cannot be equated mechanically with lower environmental effectiveness.
 - Limit: small sample, short duration and no pure no-program control constrain extrapolation. The authors do not estimate socioeconomic effects; Ghanaian program comparability remains unverified.
+
+
+## Additional uploaded literature — 14 November 2026
+
+Twenty new references (E16–E35); three existing entries (E05, E07, E11) now have uploaded PDFs. Screening covered bibliographic headers, abstracts and selected conclusion/discussion sections. This is not a claim of exhaustive full-text or replication review. Current file names and intended destinations are recorded in `provenance/drive_current_file_map.csv`; see the intake verification record for completion status.
+
+### E16 — Eva-Marie Meemken (2020)
+
+**Do smallholder farmers benefit from sustainability standards? A systematic review and meta-analysis**. *Global Food Security*. [DOI](https://doi.org/10.1016/j.gfs.2020.100373) · [Uploaded PDF](https://drive.google.com/file/d/1D-6iR0E5LnkvwWGGF-WIL01YezJFJgGW/view?usp=drivesdk)
+
+- Systematischer Review und Meta-Analyse von 97 Studien.
+- Zertifizierte Betriebe erzielen im Mittel höhere Preise, Gewinne und Haushaltseinkommen.
+- Effekte auf Kosten und Erträge sind heterogen; Lieferketten und lokaler Kontext sind entscheidend.
+- H2: Teilnahme hängt auch von erwarteten privaten Erträgen und Kosten ab.
+- Keine Galamsey-Studie; Selektion und unterschiedliche Qualität der Primärstudien begrenzen Übertragbarkeit.
+
+### E17 — Stefanie Engel; Stefano Pagiola; Sven Wunder (2008)
+
+**Designing payments for environmental services in theory and practice: An overview of the issues**. *Ecological Economics*. [DOI](https://doi.org/10.1016/j.ecolecon.2008.03.011) · [Uploaded PDF](https://drive.google.com/file/d/1qkyEBD_EaXme98GSRGUo7fKRliL59GNJ/view?usp=drivesdk)
+
+- Konzeptioneller Review zur Gestaltung von Zahlungen für Ökosystemleistungen (PES).
+- Unterscheidet externe gesellschaftliche Nutzen von privaten Anreizen der Landnutzer.
+- Teilnahme und Wirkung hängen von Zahlungsdesign, Opportunitätskosten und institutionellen Bedingungen ab.
+- H2/RQ3: Umweltbewusstsein allein garantiert keine wirtschaftlich tragfähige Teilnahme.
+- Nur dann direkt auf unsere Programme anwendbar, wenn tatsächlich vergleichbare Zahlungen und Verpflichtungen bestehen.
+
+### E18 — Daniel Ayalew Ali; Klaus Deininger; Markus Goldstein (2014)
+
+**Environmental and gender impacts of land tenure regularization in Africa: Pilot evidence from Rwanda**. *Journal of Development Economics*. [DOI](https://doi.org/10.1016/j.jdeveco.2013.12.009) · [Uploaded PDF](https://drive.google.com/file/d/1Km-tbFVQjQwRa61-DZ0WSwLBr8K2rGh_/view?usp=drivesdk)
+
+- Geografisches Diskontinuitätsdesign zur Pilot-Landregistrierung in Ruanda.
+- Dokumentiert Verbesserungen von Land- und Erbrechten für bestimmte Gruppen.
+- Investitionen in Bodenschutz steigen, besonders bei weiblich geführten Haushalten.
+- H2: Sicherung künftiger Nutzungsrechte kann langfristige Umweltinvestitionen erleichtern.
+- Kein Nachweis, dass Bergbau in unserem Untersuchungsgebiet Landrechte verändert; lokaler Vermittlungskanal bleibt zu prüfen.
+
+### E19 — Markus Goldstein; Kenneth Houngbedji; Florence Kondylis; Michael O’Sullivan; Harris Selod (2018)
+
+**Formalization without certification? Experimental evidence on property rights and investment**. *Journal of Development Economics*. [DOI](https://doi.org/10.1016/j.jdeveco.2017.12.008) · [Uploaded PDF](https://drive.google.com/file/d/1IMCDn1htaQVWpNYzwN0fS8DTWAUiOTZT/view?usp=drivesdk)
+
+- Groß angelegtes randomisiertes Experiment zur Landabgrenzung in Benin.
+- Markierte Parzellengrenzen erhöhen Sicherheit auch vor vollständiger Zertifizierung.
+- Behandelte Flächen zeigen mehr langfristige Investitionen; Wirkungen unterscheiden sich nach Geschlecht und Lage.
+- H2: Erwartete Verfügbarkeit des Bodens beeinflusst Investitionshorizonte.
+- Investitionsverlagerungen zwischen sicheren und unsicheren Parzellen verhindern eine pauschale Vorzeichenannahme.
+
+### E20 — James Fenske (2011)
+
+**Land tenure and investment incentives: Evidence from West Africa**. *Journal of Development Economics*. [DOI](https://doi.org/10.1016/j.jdeveco.2010.05.001) · [Uploaded PDF](https://drive.google.com/file/d/1Wymhiium_VcJweHWXJQClBwdPMOFKnC8/view?usp=drivesdk)
+
+- Quantitativer Literaturüberblick und Analyse von neun westafrikanischen Datensätzen.
+- Beziehung zwischen Landrechten und Investitionen hängt von Messung, Stichprobe und Modell ab.
+- Zusammenhänge sind für Brache und Baumpflanzung robuster als für Arbeit, Dünger und andere Inputs.
+- H2: Besonders passende Grundlage für längerfristige Investitionen bei Baumkulturen.
+- Selbstberichtete Sicherheit ist kein durchgängig guter Prädiktor; kein universeller kausaler Effekt.
+
+### E21 — Oriana Bandiera; Imran Rasul (2006)
+
+**Social Networks and Technology Adoption in Northern Mozambique**. *The Economic Journal*. [DOI](https://doi.org/10.1111/j.1468-0297.2006.01115.x) · [Uploaded PDF](https://drive.google.com/file/d/1rqEY8Xb5pTBixKiM_158arXJxbKBMctO/view?usp=drivesdk)
+
+- Untersucht Einführung von Sonnenblumen in einem NGO-Projekt und Netzwerke von Familie und Freunden.
+- Adoption hängt umgekehrt U-förmig mit der Zahl von Adoptierenden im Netzwerk zusammen.
+- Weniger informierte Landwirte reagieren stärker auf Entscheidungen anderer.
+- H2/RQ3: Informationszugang und Netzwerke können Teilnahme unabhängig von Umweltpräferenzen erklären.
+- Keine direkte Evidenz zu Bergbau oder Nachhaltigkeitsprogrammen; Netzwerkzusammenhang nicht als universelles positives Peer-Signal lesen.
+
+### E22 — Xavier Giné; Dean Yang (2009)
+
+**Insurance, credit, and technology adoption: Field experimental evidence from Malawi**. *Journal of Development Economics*. [DOI](https://doi.org/10.1016/j.jdeveco.2008.09.007) · [Uploaded PDF](https://drive.google.com/file/d/17FmsodeQmBBD-X3-Zmozlgid3IooXS25/view?usp=drivesdk)
+
+- Randomisiertes Feldexperiment mit rund 800 Mais- und Erdnussbauern.
+- Vergleicht Kreditangebote mit und ohne verpflichtende Wetterversicherung.
+- Versicherungsbündel reduziert Kreditaufnahme um 13 Prozentpunkte gegenüber 33 Prozent ohne Versicherung.
+- H2: Vertragsdetails, Versicherungskosten und bestehende implizite Absicherung können Teilnahme dominieren.
+- Wichtige Gegenprüfung zur vereinfachten Erwartung, dass jede Risikoreduktion die Teilnahme erhöht.
+
+### E23 — Stefan Dercon; Luc Christiaensen (2011)
+
+**Consumption risk, technology adoption and poverty traps: Evidence from Ethiopia**. *Journal of Development Economics*. [DOI](https://doi.org/10.1016/j.jdeveco.2010.08.003) · [Uploaded PDF](https://drive.google.com/file/d/17173R5mIwW3oLGoDrUe2ZPqEFaXMJAtI/view?usp=drivesdk)
+
+- Theoretisches Modell und äthiopische Paneldaten zur Düngernutzung.
+- Historische Niederschlagsverteilungen helfen, Risiken schlechter Konsumergebnisse abzubilden.
+- Downside-Risiken reduzieren Investitionen auch nach Berücksichtigung saisonaler Kapitalbeschränkungen.
+- H2: Haushalte können rentable Investitionen meiden, wenn Verluste existenzbedrohend wären.
+- Nicht auf höhere subjektive Diskontierung oder fehlendes Umweltbewusstsein schließen; kein Mining-Kontext.
+
+### E24 — Christopher B. Barrett; Thomas Reardon; Patrick Webb (2001)
+
+**Nonfarm income diversification and household livelihood strategies in rural Africa: concepts, dynamics, and policy implications**. *Food Policy*. [DOI](https://doi.org/10.1016/S0306-9192(01)00014-8) · [Uploaded PDF](https://drive.google.com/file/d/1qGAE_PpU4m8OW2oqiw_4zzFxZR6pLgdi/view?usp=drivesdk)
+
+- Konzeptioneller Überblick und Synthese zu ländlicher Einkommensdiversifizierung.
+- Unterscheidet krisen- und risikogetriebene Push-Faktoren von chancengetriebenen Pull-Faktoren.
+- Zugang zu hochrentablen außerlandwirtschaftlichen Tätigkeiten kann durch Vermögen, Fähigkeiten und Kapital begrenzt sein.
+- H1: Einkommenskonzentration kann Spezialisierung oder fehlende Ausweichmöglichkeiten widerspiegeln.
+- Kein direkter Beleg für einen steigenden Cashew-Anteil bei Bergbauexposition.
+
+### E25 — Ishmael Hashmiu; Olivia Agbenyega; Evans Dawoe (2022)
+
+**Determinants of crop choice decisions under risk: A case study on the revival of cocoa farming in the Forest-Savannah transition zone of Ghana**. *Land Use Policy*. [DOI](https://doi.org/10.1016/j.landusepol.2021.105958) · [Uploaded PDF](https://drive.google.com/file/d/1sx30hv0oKZGIYxTPO4bqKrR0jNEZ7rDB/view?usp=drivesdk)
+
+- Befragung von 408 Haushalten und 32 Schlüsselinformanten in zwölf Gemeinden.
+- Anbauentscheidungen hängen mit Marktsicherheit, Dürre- und Finanzrisiken, Landbesitz und Netzwerken zusammen.
+- Cashew ist Teil der alternativen Anbau- und Diversifizierungsoptionen.
+- H1: Risikoumfeld erklärt Portfoliowahl; eine Veränderung von Einkommensanteilen ist nicht automatisch ein Anbauwechsel.
+- Beobachtungsstudie ohne Bergbaueffekt; vermutlich eng verwandte Stichprobe zum zweiten Hashmiu-Paper, daher keine unabhängigen Replikationen zählen.
+
+### E26 — Ishmael Hashmiu; Olivia Agbenyega; Evans Dawoe (2022)
+
+**Cash crops and food security: evidence from smallholder cocoa and cashew farmers in Ghana**. *Agriculture & Food Security*. [DOI](https://doi.org/10.1186/s40066-022-00355-8) · [Uploaded PDF](https://drive.google.com/file/d/1w-_P9ShOhhtd-LjegbMeefNoFyNO7_8D/view?usp=drivesdk)
+
+- Haushaltsbefragung mit 408 Haushalten in zwölf Gemeinden; Ernährungssicherheit und Anbauportfolio.
+- Beschreibt positive Beziehungen zwischen Kakaoanbau, Einkommen und Ernährungssicherheit.
+- Cashew und Nahrungskulturen können sich mit Kakao ergänzen; alleiniger Kakaoerlös garantiert keine Ernährungssicherheit.
+- H1: Wichtig für Portfoliozusammensetzung und die Unterscheidung von Cash-Crop-Abhängigkeit und Wohlfahrt.
+- Kein kausaler Mining-Test und kein Nachweis besonderer Verschmutzungsresistenz von Cashew.
+
+### E27 — Frank Baffour-Ata; Lawrence Guodaar; Winifred Ayinpogbilla Atiah; Rebecca Naa Merley Larbi (2025)
+
+**Adoption of climate-smart agriculture among smallholder cashew farmers in Jaman North, Ghana: Interventions, determinants, and barriers**. *World Development Sustainability*. [DOI](https://doi.org/10.1016/j.wds.2025.100256) · [Uploaded PDF](https://drive.google.com/file/d/162Afu-S6-iCrYcuYgq3iu0q8HLFx3Cxm/view?usp=drivesdk)
+
+- Mixed-Methods-Studie: 250 Cashew-Haushalte, zehn Gruppendiskussionen und fünf Schlüsselinformanten.
+- Dokumentiert unterschiedliche Verbreitung von Climate-Smart-Agriculture-Praktiken.
+- Berichtet Kredit-, Technologie- und institutionelle Unterstützungsbarrieren sowie Zusammenhänge mit Beratung und Haushaltsmerkmalen.
+- H2: Unmittelbar passende regionale Evidenz für Umsetzungsbarrieren bei Cashew.
+- Keine kausale Mining-Evidenz; regionale Neuheit enger fassen. World Development Sustainability ist ein anderes Journal als World Development.
+
+### E28 — Tim Wegenast; Jule Beck (2020)
+
+**Mining, rural livelihoods and food security: A disaggregated analysis of sub-Saharan Africa**. *World Development*. [DOI](https://doi.org/10.1016/j.worlddev.2020.104921) · [Uploaded PDF](https://drive.google.com/file/d/13KK1NqCMR3-6fxZK_55OizYhOwX93LKT/view?usp=drivesdk)
+
+- Verknüpft geokodierte DHS-/Afrobarometer-Daten mit Gold-, Diamant- und Kupferminen.
+- Untersucht Unterschiede nach Geschlecht und Eigentümerstruktur mit mehreren ökonometrischen Ansätzen.
+- Befunde zeigen schlechtere Ernährungssicherheit insbesondere für Frauen und im Umfeld multinationaler Firmen.
+- H1: Verteilungswirkungen können auseinanderlaufen; ein durchschnittlicher Einkommenseffekt reicht nicht.
+- Vorwiegend unternehmerischer/industrieller Bergbau; konkrete Mechanismen und Übertragbarkeit auf Galamsey nicht abschließend identifiziert.
+
+### E29 — Gavin Hilson (2016)
+
+**Farming, small-scale mining and rural livelihoods in Sub-Saharan Africa: A critical overview**. *The Extractive Industries and Society*. [DOI](https://doi.org/10.1016/j.exis.2016.02.003) · [Uploaded PDF](https://drive.google.com/file/d/1le0G-Q26CxKOd6I1K5xFVY48x04e-aFa/view?usp=drivesdk)
+
+- Kritischer Literaturüberblick zur Verbindung von Subsistenzlandwirtschaft und ASM.
+- Betont wechselseitige Einkommens- und Finanzierungsbeziehungen statt reiner Verdrängung.
+- Institutionelle Behandlung und Informalität prägen die Möglichkeiten kombinierter Lebensgrundlagen.
+- H1/H2: Mining-Einkommen kann Diversifizierung und landwirtschaftliche Investitionen finanzieren.
+- Review und politische Argumentation, keine eigene kausale Schätzung; Gegenmechanismus zu ausschließlich negativen Erwartungen.
+
+### E30 — Gavin Hilson; Chris Garforth (2012)
+
+**‘Agricultural Poverty’ and the Expansion of Artisanal Mining in Sub-Saharan Africa: Experiences from Southwest Mali and Southeast Ghana**. *Population Research and Policy Review*. [DOI](https://doi.org/10.1007/s11113-012-9229-6) · [Uploaded PDF](https://drive.google.com/file/d/1G0W_dsbUcKkvHIlYH5Mu62k2PHddJWJn/view?usp=drivesdk)
+
+- Fallbezogene Analyse aus Südwest-Mali und Südost-Ghana.
+- Argumentiert, dass landwirtschaftliche Notlagen und saisonale Einkommen Haushalte in ASM führen.
+- Mining kann als ergänzende Einkommensstrategie aus agrarischer Abhängigkeit entstehen.
+- H1: Wichtiger Beleg für Selektionsprozesse und mögliche umgekehrte Kausalität.
+- Kein Nachweis, dass höhere Bergbauexposition höhere Cashew-Abhängigkeit verursacht.
+
+### E31 — Jan von der Goltz; Prabhat Barnwal (2019)
+
+**Mines: The local wealth and health effects of mineral mining in developing countries**. *Journal of Development Economics*. [DOI](https://doi.org/10.1016/j.jdeveco.2018.05.005) · [Uploaded PDF](https://drive.google.com/file/d/1ww2qyOv3d83oi5nalXpPByDX0CsJHlL0/view?usp=drivesdk)
+
+- Mikrodaten aus 44 Ländern und rund 800 Minen; mehrere Identifikationsansätze.
+- Lokale Vermögensgewinne gehen mit erhöhten gesundheitlichen Belastungen einher.
+- Befunde verdeutlichen gleichzeitig wirtschaftliche Vorteile und umweltbezogene Kosten.
+- H1/H2: Negative Umweltfolgen schließen positive Einkommens- und Finanzierungseffekte nicht aus.
+- Vermögen ist nicht Cashew-Einkommen; industriellen Bergbau nicht ungeprüft auf ASM übertragen.
+
+### E32 — Andreas Kotsadam; Anja Tolonen (2016)
+
+**African Mining, Gender, and Local Employment**. *World Development*. [DOI](https://doi.org/10.1016/j.worlddev.2016.01.007) · [Uploaded PDF](https://drive.google.com/file/d/1okpKWqNlVN_exwtSmOw4zz0Dc2Nx2Nd2/view?usp=drivesdk)
+
+- Geografisches Difference-in-Differences mit Minenöffnungen/-schließungen und rund 800.000 Personen.
+- Industrielle Minenöffnungen verschieben weibliche Beschäftigung von Landwirtschaft zu Dienstleistungen.
+- Mehr Geldentlohnung kann mit einem Rückgang der gesamten weiblichen Beschäftigung einhergehen.
+- H1: Belastbarer Anker für Arbeitsmarkt- und Einkommensumschichtung als Gegenmechanismus.
+- Sektor-, geschlechts- und distanzabhängige Effekte; keine Aussage zum Cashew-Anteil in unserem Sample.
+
+### E33 — Anja Benshaul-Tolonen; Punam Chuhan-Pole; Andrew Dabalen; Andreas Kotsadam; Aly Sanoh (2019)
+
+**The local socioeconomic effects of gold mining: Evidence from Ghana**. *The Extractive Industries and Society*. [DOI](https://doi.org/10.1016/j.exis.2019.07.008) · [Uploaded PDF](https://drive.google.com/file/d/1vPe0oWZLZWfi_0TXU3GyiTih0DW8Wz4O/view?usp=drivesdk)
+
+- Geokodierte Haushaltsdaten und Goldmineninformationen; lokale und distriktbezogene DiD-Analysen.
+- Männer profitieren von direkter Beschäftigung, Frauen unter anderem von indirekten Dienstleistungen.
+- Beschreibt mehr Geldentlohnung und geringere Säuglingssterblichkeit im Umfeld untersuchter Minen.
+- H1/H2: Ghana-spezifische Gegenhypothese über neue Einkommen und Finanzierungsmöglichkeiten.
+- Studie zu industrieller Goldförderung; kein unmittelbarer Galamsey- oder Cashew-Effekt.
+
+### E34 — Daniel Siaw; George Ofosu; David Sarpong (2023)
+
+**Cocoa production, farmlands, and the galamsey: Examining current and emerging trends in the ASM-agriculture nexus**. *Journal of Rural Studies*. [DOI](https://doi.org/10.1016/j.jrurstud.2023.103044) · [Uploaded PDF](https://drive.google.com/file/d/1IvOFTMtmi_Q4OuwbPo6rh0XNCM-OIuRU/view?usp=drivesdk)
+
+- Qualitative Interviews mit Akteuren aus Kakao- und Mining-Wertschöpfungsketten.
+- Identifiziert Druckstrategien beim Erwerb von Farmland durch Mining-Akteure (coerced to sell).
+- Beschreibt Landverlust sowie neue Beschäftigungs- und Diversifizierungswege.
+- H1/H2: Direkter Ghana-ASM-Anker für Landdruck und veränderte landwirtschaftliche Handlungsoptionen.
+- Qualitative Mechanismenevidenz; Kakao ist nicht Cashew und Befunde bestimmen kein Vorzeichen des Cashew-Einkommensanteils.
+
+### E35 — Lukas Vashold; Gustav Pirich; Maximilian Heinze; Nikolas Kuschnig (2026)
+
+**Downstream impacts of mines on agriculture in Africa**. *Journal of Development Economics*. [DOI](https://doi.org/10.1016/j.jdeveco.2025.103671) · [Uploaded PDF](https://drive.google.com/file/d/18FmWgO4fSylgtWK1IdQDtlMQe6XRJn_o/view?usp=drivesdk)
+
+- Quasi-experimenteller Vergleich flussaufwärts und flussabwärts von Minen entlang gerichteter Flussnetze.
+- Fernerkundete Vegetationsindizes dienen als indirekte Produktivitätsmaße.
+- Findet geringere Peak-Vegetation und landwirtschaftliche Beeinträchtigungen flussabwärts.
+- H1: Starker Anker für wasservermittelte landwirtschaftliche Externalitäten und räumliche Expositionsmechanismen.
+- Keine direkt gemessenen Cashew-Einkommen; Vegetationsproxy und Umrechnung in Ernteverluste unterscheiden. Publikationsjahr 2026 trotz DOI-Jahr 2025.
