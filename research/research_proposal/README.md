@@ -1,0 +1,45 @@
+# Research Proposal — zentraler Projektordner
+
+Stand: 21. November 2026.
+
+**Aktuelle Arbeitsfassung:** [Proposal V2 in Google Docs](https://docs.google.com/document/d/1hnU2aijXsFvDXWTUQdFacfINTt6iStp4OAF2XMCYbGs/edit). Vier Seiten Haupttext, zwei Seiten APA-Literaturverzeichnis, eine Seite Variablentabelle. [PDF-Snapshot](https://drive.google.com/file/d/1lfBsg2xoBUY6mQ89Zwo6ZAG-ODwP2TbV/view). Die Fragebogen-/Codebook-Angaben bleiben auf Nutzerwunsch gelb markierte Leerstellen. Keine eigenen Ergebnisse oder neuen Datenanalysen.
+
+## Ordner und Inhalte
+
+| Bereich | Inhalt |
+|---|---|
+| [01_Feedback_and_V1](https://drive.google.com/drive/folders/1lIUeHvIJbWpMB6toa4PJNM9cyiOm7JlY) | Original der kommentierten V1, 39 Kommentare und sieben Vorschlags-IDs als Archiv, E-Mail im übermittelten Wortlaut, Beispielmanuskript, kommentarweise Umsetzung in V2 |
+| [02_Working_Materials](https://drive.google.com/drive/folders/19l4nBjxR-rMKOcxkT_-vWalmKLt5mG4Q) | V2 als Markdown, 19 verwendete Quellen, ergänzende Lektürenotizen, Snapshot der 80 bisherigen Literaturdatensätze und Notizen; ältere Hypothesen-/Arbeitsdokumente klar als historisch |
+| [03_Overleaf_Final_Version](https://drive.google.com/drive/folders/1H2I_zjSgg7kPAuw17DXwCKuyKgdC3b7b) | Unverändertes Original-ZIP für die spätere finale Fassung |
+| V2 im Hauptordner | Editierbares Google Doc und geprüfter PDF-Snapshot |
+
+## Originale und weiterführende Bestände
+
+- [Kommentierte V1, unveränderte Dokument-ID](https://docs.google.com/document/d/1s7vF_r95kV74uKq9xjLfwRoY6KdF1FEP5KNSmNgEvpI/edit). Das Original wurde in den Feedbackordner verschoben. Kommentare bleiben offen; es wurden keine Antworten versendet oder Vorschläge im Original angenommen.
+- [Umsetzungsprotokoll: 39 Kommentare und sieben Textvorschläge](https://docs.google.com/document/d/1n9K_4BCAuTVbbESAlukseaVjoptqFnFN/edit?usp=drivesdk&ouid=104270156853685704389&rtpof=true&sd=true).
+- [Franzis E-Mail](https://drive.google.com/file/d/1ZC1aAjTRq97VU3ELKqiN-S-aG6upxi6I/view): Transkript aus dem Chat; ursprüngliches Versanddatum nicht mitgeteilt.
+- [Beispielpaper](https://drive.google.com/file/d/1zDREXGZ6p8Zc9uaLyxhD4vn2Ch6vqGo2/view): unveröffentlichtes Manuskript, keine bestätigte Publikationsjahresangabe.
+- [Literaturbibliothek](https://drive.google.com/drive/folders/1FK-5a3qyTV9y12WGmrmrwtNyjuJdMVIv) und [Literatur-Sheet](https://docs.google.com/spreadsheets/d/1u15vqGnyO2IEfGE6WojkpyIru3guk6-0v4xKVOLHvAM/edit). Originalbestände mit stabilen IDs. Das Sheet dokumentiert den bisherigen PDF-Bestand; die 19 V2-Referenzen stehen separat in SOURCES_V2.csv.
+- [Ursprüngliche Gliederung vom 14. November](https://docs.google.com/document/d/14tozLMSxRZ8dfbBSa05pp94SHDhkgEUw9Zx53qrAvAY/edit).
+- [Übergeordneter Projektbereich mit früheren Methodik-/Ergebnisunterlagen](https://drive.google.com/drive/folders/1q76BxywMzF3_-AoRjSV70H0wwr9_7qJU). Diese Unterlagen wurden nicht neu ausgewertet.
+
+Bibliothek, Sheet und alte Gliederung sind hier verlinkt, nicht verschoben: Der Connector lehnte die Elternordneränderung mit `cannotAddParent` ab. Es wurden keine Duplikate des aktiven Sheets angelegt.
+
+## Was V2 klärt — und was offen bleibt
+
+V2 ersetzt die unbelegte Programmteilnahme durch selbstberichtete landwirtschaftliche Praktiken, begrenzt das Einkommensziel auf Cashew-Abhängigkeit und trennt Kredit von Investition und Mining-Einnahmen. Literaturbefunde, mögliche Kanäle und eigene Hypothesen sind getrennt. H1 und H2 enthalten Richtungsannahmen, die die Literatur nicht als allgemeingültig beweist; frühere explorative Analysen sind offenzulegen.
+
+Offen bleiben der verbindliche Itemwortlaut, Kodierung/Skalen, Referenzzeiträume, genaue Praxisdefinition, Koordinatenart, finales Analysestichproben-N und die fachliche Geodatenvalidierung. Direkte Evidenz für Mining-Einkommen als Ursache einer konkret abgefragten nachhaltigen Praxis fehlt. Diese Grenzen werden ausdrücklich benannt.
+
+## Repo-Synchronisation
+
+Lokaler Ordner: `research/research_proposal/` im Repository `BA_Thesis_SmallMinesDS`.
+
+- `04_versions/PROPOSAL_V2.md` und PDF: geprüfte V2; Fließtext und alle 24 Tabellenzellen mit Drive abgeglichen.
+- `01_feedback_and_v1/`: E-Mail, Beispielpaper, V1-Text vor Kommentaren sowie kommentiertes Google-Dokument und Kommentare als JSON-Snapshot.
+- `02_working_materials/`: V2-Quellenregister und ergänzende Notizen; Haupt-Literaturregister bleibt unter `research/literature.csv`.
+- `03_overleaf/`: Original-ZIP, unverändert entpackte Quellen und Herkunftsnachweis.
+- `04_versions/verification_2026-11-21.json`: Umfang, Prüfergebnis und Hashes.
+
+Die LaTeX-Vorlage enthält noch Beispieltexte und Beispielreferenzen. V2 ist noch nicht in die finale LaTeX-Fassung übertragen. Keine Haushaltsdaten oder Koordinaten wurden in diesen Ordner übernommen. Lokale Synchronisation; in diesem Arbeitsschritt kein Git-Push.
+

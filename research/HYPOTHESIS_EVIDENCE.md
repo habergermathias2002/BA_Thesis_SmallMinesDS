@@ -1,3 +1,5 @@
+> Historical working document (14 November 2026). Current framing and hypotheses: [Proposal V2](research_proposal/04_versions/PROPOSAL_V2.md). Programme-participation language here is superseded; questionnaire details remain open.
+
 # Hypothesis evidence after the new PDF intake
 
 14 November 2026. This synthesis complements PROPOSAL_WORKING.md. It uses targeted screening of uploaded PDFs (headers, abstracts and selected conclusions/discussion), not an exhaustive methodological audit. The existing household/geospatial data have not been changed.

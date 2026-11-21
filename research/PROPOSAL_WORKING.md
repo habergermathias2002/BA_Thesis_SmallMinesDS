@@ -1,3 +1,5 @@
+> Historical working document (14 November 2026). Current framing and hypotheses: [Proposal V2](research_proposal/04_versions/PROPOSAL_V2.md). Programme-participation language here is superseded; questionnaire details remain open.
+
 # Mining exposure, agricultural dependence and sustainability participation in Ghana's cashew economy
 
 **Detailed working proposal — version 0.1 with literature intake update, 14 November 2026**

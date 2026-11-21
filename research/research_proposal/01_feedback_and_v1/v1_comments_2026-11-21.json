@@ -1,0 +1,916 @@
+{
+  "documentId": "1s7vF_r95kV74uKq9xjLfwRoY6KdF1FEP5KNSmNgEvpI",
+  "comments": [
+    {
+      "id": "doco.DZkAXZAae6MTSukm3zdfiw",
+      "kind": "drive#comment",
+      "content": "good, keep for reference - later those two parts are not needed anymore; we can keep them here for now to wrap it up",
+      "htmlContent": "good, keep for reference - later those two parts are not needed anymore; we can keep them here for now to wrap it up",
+      "createdTime": "2026-11-18T17:29:12.210Z",
+      "modifiedTime": "2026-11-18T17:30:31.472Z",
+      "resolved": false,
+      "anchor": "kix.fw4ij0gjiosm",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "5.2 Limitations"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": [
+        {
+          "id": "doco.UBgHBGK5nTLX-SC3ByHIYA",
+          "kind": "drive#reply",
+          "content": "what I'd like you to do is to structure the limitations across internal and external validity - I'd like to see if you can draw that differentiation as a BA student and apply it to your study :)",
+          "htmlContent": "what I&#39;d like you to do is to structure the limitations across internal and external validity - I&#39;d like to see if you can draw that differentiation as a BA student and apply it to your study :)",
+          "createdTime": "2026-11-18T17:30:31.472Z",
+          "modifiedTime": "2026-11-18T17:30:31.472Z",
+          "action": null,
+          "deleted": false,
+          "author": {
+            "displayName": "Franziska Jäckel",
+            "emailAddress": null,
+            "me": false,
+            "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+          }
+        }
+      ]
+    },
+    {
+      "id": "doco.X74AtjFe4PI7JYSRnmZBoQ",
+      "kind": "drive#comment",
+      "content": "please include the estimation function and describe it and explain why you use it",
+      "htmlContent": "please include the estimation function and describe it and explain why you use it",
+      "createdTime": "2026-11-18T17:27:35.548Z",
+      "modifiedTime": "2026-11-18T17:28:11.553Z",
+      "resolved": false,
+      "anchor": "kix.kgpd6nwzt0h",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "The analysis will begin with exposure distributions, missingness and variation within and between communities. Ordered-response models will examine cashew-income categories, reporting predicted category probabilities rather than percentage-point income changes. Binary-response models will examine participation through predicted probabilities and average marginal effects, with linear-probability estimates as a sensitivity check. A parsimonious adjustment set will draw on documented demographic characteristics and defensible pre-exposure covariates. District effects will account for broad location differences. Community effects will be considered only where sufficient within-community exposure variation exists; neither approach removes all confounding."
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": [
+        {
+          "id": "doco.ZdKv5kj0vSJxWNGNXobTZg",
+          "kind": "drive#reply",
+          "content": "BRIEFLY; nobody wants to read many fancy terms, just enough to describe it - look the study I sent you",
+          "htmlContent": "BRIEFLY; nobody wants to read many fancy terms, just enough to describe it - look the study I sent you",
+          "createdTime": "2026-11-18T17:28:11.553Z",
+          "modifiedTime": "2026-11-18T17:28:11.553Z",
+          "action": null,
+          "deleted": false,
+          "author": {
+            "displayName": "Franziska Jäckel",
+            "emailAddress": null,
+            "me": false,
+            "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+          }
+        }
+      ]
+    },
+    {
+      "id": "doco._Bt2PDJrlH6AgxvS2uD1Qg",
+      "kind": "drive#comment",
+      "content": "cannot judge it right now, need to get into it myself in the next days",
+      "htmlContent": "cannot judge it right now, need to get into it myself in the next days",
+      "createdTime": "2026-11-18T17:26:17.178Z",
+      "modifiedTime": "2026-11-18T17:26:17.178Z",
+      "resolved": false,
+      "anchor": "kix.cdcqgamownn4",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "Mining exposure will draw on the existing Sentinel-2 January 2025 mosaic and a locally adapted segmentation workflow based on SmallMinesDS (Ofori-Ampofo et al., 2025). Local annotations support adaptation to Bono and Bono East. Mapping assessment will distinguish tuning data from geographically separated validation and examine confusion with other bare-ground surfaces. Exposure indicators will include mapped mining area within a local buffer and distance to mapped mining footprints, with broader buffers as sensitivity measures. The existing 5-km definition will be retained as a transparent starting specification, rather than described as a known pollution radius. Image timing will be checked against survey reference periods. Footprints indicate mining-like land cover, not legal status, current activity or a measured pollutant dose."
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.CoLYxZ0ZO1hEqexwk7mFhA",
+      "kind": "drive#comment",
+      "content": "good, include a table with wording and measures",
+      "htmlContent": "good, include a table with wording and measures",
+      "createdTime": "2026-11-18T17:25:24.883Z",
+      "modifiedTime": "2026-11-18T17:25:24.883Z",
+      "resolved": false,
+      "anchor": "kix.tt3qepr38r55",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "The household survey supplies georeferenced observations, socioeconomic characteristics, an ordered measure of cashew-income dependence, a participation indicator and reported environmental concern. The questionnaire and codebook will determine exact category definitions, reference periods, programme content and whether coordinates locate residences or farms. In particular, the four ordered income-share categories will not be treated as exact percentages. The participation item will be interpreted according to its wording; participation, willingness and carbon-contract adoption are not interchangeable. Where offer or eligibility information is absent, observed participation cannot be decomposed into access and take-up."
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.IUjREni7UdG_UYlbwglitw",
+      "kind": "drive#comment",
+      "content": "if you mark this as exploratory, then you need a directional prior to the first two questions",
+      "htmlContent": "if you mark this as exploratory, then you need a directional prior to the first two questions",
+      "createdTime": "2026-11-18T17:20:06.036Z",
+      "modifiedTime": "2026-11-18T17:21:35.516Z",
+      "resolved": false,
+      "anchor": "kix.90dtt0iyb05z",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "The third question is exploratory:"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": [
+        {
+          "id": "doco.69tCTOAg2GeuAstEBzQR7A",
+          "kind": "drive#reply",
+          "content": "if you merge it with the hypotheses part, you have your priors",
+          "htmlContent": "if you merge it with the hypotheses part, you have your priors",
+          "createdTime": "2026-11-18T17:21:35.516Z",
+          "modifiedTime": "2026-11-18T17:21:35.516Z",
+          "action": null,
+          "deleted": false,
+          "author": {
+            "displayName": "Franziska Jäckel",
+            "emailAddress": null,
+            "me": false,
+            "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+          }
+        }
+      ]
+    },
+    {
+      "id": "doco.62zmsdgzHZNn_esPjIP-OQ",
+      "kind": "drive#comment",
+      "content": "it's nice to build up on an existing framework and derive your hypotheses from them; you can use it in the literature review to structure your thoughts\n\nI am unfamiliar with that specific one (if it exists), it needs citation from the developers",
+      "htmlContent": "it&#39;s nice to build up on an existing framework and derive your hypotheses from them; you can use it in the literature review to structure your thoughts<br><br>I am unfamiliar with that specific one (if it exists), it needs citation from the developers",
+      "createdTime": "2026-11-18T17:18:26.214Z",
+      "modifiedTime": "2026-11-18T17:18:26.214Z",
+      "resolved": false,
+      "anchor": "kix.o36qd0fa7y2c",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "A conceptual household framework organizes the argument: households allocate land, labour and cash across agricultural and non-agricultural activities while facing risk and constraints. Participation requires programme access and eligibility, feasible commitments, and sufficient expected private benefits relative to direct and opportunity costs. Mining can affect each component through environmental damage, outside earnings or uncertainty over future agricultural returns."
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.4iAsRYtAaoNWRTKtB7PLBA",
+      "kind": "drive#comment",
+      "content": "quite repetitive to the first part; if you structure the intro and literature review well, identifiy the gap and derive your hypotheses from it; then this part is not needed",
+      "htmlContent": "quite repetitive to the first part; if you structure the intro and literature review well, identifiy the gap and derive your hypotheses from it; then this part is not needed",
+      "createdTime": "2026-11-18T17:16:18.939Z",
+      "modifiedTime": "2026-11-18T17:16:29.081Z",
+      "resolved": false,
+      "anchor": "kix.4r3od3690z1g",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "3. Research Objectives &amp; Questions"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.mrRpBopJ2lWzzlC05h3glg",
+      "kind": "drive#comment",
+      "content": "you have to motivate the research gap in your introduction and structure the literature review according to that in more depth to make the argument that this is interesting\n\n1. Why do we care about mining --> environmental degradation \n\n2. Why do people mine --> income diversification to increase resilience against income shocks \n\n3. What are the trade-offs? \n\n4. Ghana and cashew context --> We look at it via a case study in Ghana because illegal gold mining is quite huge there (statistics) and has negative externalities on rural households (examples); gold mining areas are close to cashew producing areas and we assume households there to be very vulnerable towards opportunities to diversify incomes (fluctuating cashew markets, monocultures in cashew driven by export demand --> very volatile markets) + mining is an economically promising option in this area even though it is harmful and illegal \n\n5. How do we assume that the co-existence of mining and cashew can affect a household?",
+      "htmlContent": "you have to motivate the research gap in your introduction and structure the literature review according to that in more depth to make the argument that this is interesting<br><br>1. Why do we care about mining --&gt; environmental degradation <br><br>2. Why do people mine --&gt; income diversification to increase resilience against income shocks <br><br>3. What are the trade-offs? <br><br>4. Ghana and cashew context --&gt; We look at it via a case study in Ghana because illegal gold mining is quite huge there (statistics) and has negative externalities on rural households (examples); gold mining areas are close to cashew producing areas and we assume households there to be very vulnerable towards opportunities to diversify incomes (fluctuating cashew markets, monocultures in cashew driven by export demand --&gt; very volatile markets) + mining is an economically promising option in this area even though it is harmful and illegal <br><br>5. How do we assume that the co-existence of mining and cashew can affect a household?",
+      "createdTime": "2026-11-18T17:12:23.349Z",
+      "modifiedTime": "2026-11-18T17:12:23.349Z",
+      "resolved": false,
+      "anchor": "kix.cwt1jfrl25y",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "cashew-income dependence and sustainability participation intersect in Bono and Bono East"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.SKAWFOv-7EadCU8rqwxvCQ",
+      "kind": "drive#comment",
+      "content": "this is what I'd also like to see in the literature review: Was this measured before in a comparable setting? How?",
+      "htmlContent": "this is what I&#39;d also like to see in the literature review: Was this measured before in a comparable setting? How?",
+      "createdTime": "2026-11-18T17:05:21.937Z",
+      "modifiedTime": "2026-11-18T17:05:21.937Z",
+      "resolved": false,
+      "anchor": "kix.7qwolb7ktf73",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "spatial mining exposure"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.4F2swhwRdA0OHkn_5taOjg",
+      "kind": "drive#comment",
+      "content": "no need of a separate section, can be integrated into overview",
+      "htmlContent": "no need of a separate section, can be integrated into overview",
+      "createdTime": "2026-11-18T17:02:50.919Z",
+      "modifiedTime": "2026-11-18T17:02:50.919Z",
+      "resolved": false,
+      "anchor": "kix.79drar7rvtrm",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "2.2 Discussion of existing research"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.lSijuVOwBzWHUVQxv_roNg",
+      "kind": "drive#comment",
+      "content": "you did establish before the potential channel of weker concern/ preferences, but not yet the present bias/ time discounting part; either you motivate it in the studies that you introduced before (but only if sustainable practices are long-term investments from which's time horizon one can discount value), or you leave it out here",
+      "htmlContent": "you did establish before the potential channel of weker concern/ preferences, but not yet the present bias/ time discounting part; either you motivate it in the studies that you introduced before (but only if sustainable practices are long-term investments from which&#39;s time horizon one can discount value), or you leave it out here",
+      "createdTime": "2026-11-18T17:02:16.561Z",
+      "modifiedTime": "2026-11-18T17:02:16.561Z",
+      "resolved": false,
+      "anchor": "kix.eajsog824v5b",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "higher subjective discount rate"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.IsVMEKg9I7OpeeHVEFjE-Q",
+      "kind": "drive#comment",
+      "content": "basically what you are doing here is just listing studies one after each other without engaging with them or show how they relate to each other; you can do that explicitly by comparing differentiating findings, or implicitly by listing them among an identified pattern (e.g. studies from West Africa have shown that income diversification improves livelihood adaptation to climate change (source1, source2, source3). However, source4 found that this effect is not uniform but depends on ...)",
+      "htmlContent": "basically what you are doing here is just listing studies one after each other without engaging with them or show how they relate to each other; you can do that explicitly by comparing differentiating findings, or implicitly by listing them among an identified pattern (e.g. studies from West Africa have shown that income diversification improves livelihood adaptation to climate change (source1, source2, source3). However, source4 found that this effect is not uniform but depends on ...)",
+      "createdTime": "2026-11-18T16:59:24.623Z",
+      "modifiedTime": "2026-11-18T16:59:24.623Z",
+      "resolved": false,
+      "anchor": "kix.1q2b4jwzbkst",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "Investment research provides the foundation for the participation question. By doing …, Karlan et al. (2014) experimentally demonstrate the importance of uninsured risk for agricultural investment in northern Ghana. Dercon and Christiaensen (2011) connect downside consumption risk to technology adoption in Ethiopia. Goldstein and Udry (2008) show how tenure security and political position relate to soil-fertility investment in Ghana; Goldstein et al. (2018) provide experimental evidence from Benin that strengthened property rights can encourage longer-term investment."
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco._L8sxbdMk5gdINB3-bwj6Q",
+      "kind": "drive#comment",
+      "content": "again, what do they find? It is not sufficient to tell the reader the regression estimation, but the outcome is what is important",
+      "htmlContent": "again, what do they find? It is not sufficient to tell the reader the regression estimation, but the outcome is what is important",
+      "createdTime": "2026-11-18T16:56:03.276Z",
+      "modifiedTime": "2026-11-18T16:56:03.276Z",
+      "resolved": false,
+      "anchor": "kix.s9g75bqtojlt",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "importance of uninsured risk for agricultural investment in northern Ghana"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.vTSzWRr5cbdRg8hxxCk4ig",
+      "kind": "drive#comment",
+      "content": "what is the participation question?",
+      "htmlContent": "what is the participation question?",
+      "createdTime": "2026-11-18T16:54:46.714Z",
+      "modifiedTime": "2026-11-18T16:54:46.714Z",
+      "resolved": false,
+      "anchor": "kix.p01rr9ok92xr",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "the participation question"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.NeaIK_Q_DlZh_Qqby67waQ",
+      "kind": "drive#comment",
+      "content": "i think nobody does that; if so, proof me otherwise",
+      "htmlContent": "i think nobody does that; if so, proof me otherwise",
+      "createdTime": "2026-11-18T16:54:12.443Z",
+      "modifiedTime": "2026-11-18T16:54:12.443Z",
+      "resolved": false,
+      "anchor": "kix.ru1t7l4ajzvj",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "Together, these contributions suggest that income composition is an adjustment margin whose welfare implications cannot be inferred from a crop’s income share alone"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.XwhxwPUf4Oz6vW0eWAzW3A",
+      "kind": "drive#comment",
+      "content": "how do they connect it/ what do they find?",
+      "htmlContent": "how do they connect it/ what do they find?",
+      "createdTime": "2026-11-18T16:52:58.884Z",
+      "modifiedTime": "2026-11-18T16:52:58.884Z",
+      "resolved": false,
+      "anchor": "kix.6mbriqsww54k",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "connect crop choice to risk and household circumstances"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.tZEKEXbhOmouo6-uvPKmOQ",
+      "kind": "drive#comment",
+      "content": "is this the same as structural vulnerability?",
+      "htmlContent": "is this the same as structural vulnerability?",
+      "createdTime": "2026-11-18T16:51:26.313Z",
+      "modifiedTime": "2026-11-18T16:51:26.313Z",
+      "resolved": false,
+      "anchor": "kix.gx3h7l2v1n1o",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "agricultural hardship"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.CglZDhmu4hjm-4Ox9h8G7g",
+      "kind": "drive#comment",
+      "content": "and what do they find?",
+      "htmlContent": "and what do they find?",
+      "createdTime": "2026-11-18T16:47:48.156Z",
+      "modifiedTime": "2026-11-18T16:47:48.156Z",
+      "resolved": false,
+      "anchor": "kix.t0uuhx724erx",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "synthesize land degradation, water pollution and labour reallocation alongside potential agricultural benefits"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.lIvK5mrzfUNtTZAU_ZwOJg",
+      "kind": "drive#comment",
+      "content": "which is? always assume a reader fully unaware of the context",
+      "htmlContent": "which is? always assume a reader fully unaware of the context",
+      "createdTime": "2026-11-18T16:47:11.438Z",
+      "modifiedTime": "2026-11-18T16:47:31.334Z",
+      "resolved": false,
+      "anchor": "kix.g1078jciz0cn",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "Ghanaian ASGM"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.eioBO8KJyOzqJsDoPKgBnA",
+      "kind": "drive#comment",
+      "content": "which adverse effects? Put the African context study first, then the Ghana case; always narrow down from broad to specific",
+      "htmlContent": "which adverse effects? Put the African context study first, then the Ghana case; always narrow down from broad to specific",
+      "createdTime": "2026-11-18T16:46:22.278Z",
+      "modifiedTime": "2026-11-18T16:46:22.278Z",
+      "resolved": false,
+      "anchor": "kix.qy98vfkfzh7l",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "Vashold et al. (2026) use upstream–downstream comparisons along African river networks to document adverse effects on vegetation and agricultural productivity proxies."
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.g2g9KFrlIiniBtEqHiKWOw",
+      "kind": "drive#comment",
+      "content": "since this is so close to your study, you can give a bit more context from theirs; what methods do they use/ explanations do they compare to come to this conclusion?",
+      "htmlContent": "since this is so close to your study, you can give a bit more context from theirs; what methods do they use/ explanations do they compare to come to this conclusion?",
+      "createdTime": "2026-11-18T16:45:41.725Z",
+      "modifiedTime": "2026-11-18T16:45:41.725Z",
+      "resolved": false,
+      "anchor": "kix.vdx1crajfy9v",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "as the most plausible explanation"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.g2Sd3AAm63gQh7SqUKZ2DQ",
+      "kind": "drive#comment",
+      "content": "what kind of agricultural production is near ghanaian gold mines?",
+      "htmlContent": "what kind of agricultural production is near ghanaian gold mines?",
+      "createdTime": "2026-11-18T16:44:44.177Z",
+      "modifiedTime": "2026-11-18T16:44:44.177Z",
+      "resolved": false,
+      "anchor": "kix.1m0x44s23vuv",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "near large-scale gold mines in Ghana"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.AcwNK3sdApcxiOM-sdcvsw",
+      "kind": "drive#comment",
+      "content": "can also expand to natural sciences to make this point, no need to stick to economics",
+      "htmlContent": "can also expand to natural sciences to make this point, no need to stick to economics",
+      "createdTime": "2026-11-18T16:43:59.879Z",
+      "modifiedTime": "2026-11-18T16:43:59.879Z",
+      "resolved": false,
+      "anchor": "kix.hz1bcj7v0pbn",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "Economic"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.c_7gJvfO1joUQVst0gndcA",
+      "kind": "drive#comment",
+      "content": "exposure, you cannot assess pressure from satellite data",
+      "htmlContent": "exposure, you cannot assess pressure from satellite data",
+      "createdTime": "2026-11-18T16:10:42.559Z",
+      "modifiedTime": "2026-11-18T16:10:42.559Z",
+      "resolved": false,
+      "anchor": "kix.fbbow1q03zka",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "extractive pressures"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.77pn6NPPTDf0k6N9bOJ2BQ",
+      "kind": "drive#comment",
+      "content": "what i think you want to say with this sentence is that globally, policies aim to achieving warming targets by trying to stimulate participation in sustainable practices, and that those practices should support livelihoods of the ones that should implement them and beyond.",
+      "htmlContent": "what i think you want to say with this sentence is that globally, policies aim to achieving warming targets by trying to stimulate participation in sustainable practices, and that those practices should support livelihoods of the ones that should implement them and beyond.",
+      "createdTime": "2026-11-18T16:10:01.484Z",
+      "modifiedTime": "2026-11-18T16:10:01.484Z",
+      "resolved": false,
+      "anchor": "kix.3jerapdheiur",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "income composition provides a complementary livelihood dimension"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.OXCb_sIw8OcdrkRP59s5wA",
+      "kind": "drive#comment",
+      "content": "which policies? context missing; are you referring to the Global South, which kind of policies, who wants that?",
+      "htmlContent": "which policies? context missing; are you referring to the Global South, which kind of policies, who wants that?",
+      "createdTime": "2026-11-18T16:06:12.628Z",
+      "modifiedTime": "2026-11-18T16:07:34.783Z",
+      "resolved": false,
+      "anchor": "kix.f6sjtbjy3n5i",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "central policy outcome"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.taKyGcXexr3rTHLtVjhONA",
+      "kind": "drive#comment",
+      "content": "okay now I think I know what you are referring to: the self-reported sustainable practices from the questionnaire \n\nYou need to be precise when describing this, put yourself into the shoes of a reader without any information of the study; context is lacking",
+      "htmlContent": "okay now I think I know what you are referring to: the self-reported sustainable practices from the questionnaire <br><br>You need to be precise when describing this, put yourself into the shoes of a reader without any information of the study; context is lacking",
+      "createdTime": "2026-11-18T16:05:46.040Z",
+      "modifiedTime": "2026-11-18T16:05:46.040Z",
+      "resolved": false,
+      "anchor": "kix.tz6ij79gwdjh",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "sustainability participation"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.x3ogK_uHuFF-kCANho-P6Q",
+      "kind": "drive#comment",
+      "content": "and you do so by strongly engaging with the literature!!!",
+      "htmlContent": "and you do so by strongly engaging with the literature!!!",
+      "createdTime": "2026-11-18T16:04:08.071Z",
+      "modifiedTime": "2026-11-18T16:04:08.071Z",
+      "resolved": false,
+      "anchor": "kix.hflw96xjpwef",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "Understanding these distinctions is necessary"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.AXUQq1O2GEhu6fWrYDGRiA",
+      "kind": "drive#comment",
+      "content": "here, you create kind of a loop: mining increases environmental damage, which is bad for agricultural, thus you need to invest in sustainable practices (to support your production??), and for that you need to generate income from mining --> confusion \n\nWhat I like is working out the trade-off that you already hint towards: (illegal) mining is an environmental harmful practice that has externalities on other livelihoods around the exposed areas or even further downstream; nevertheless it can be livelihood supporting for rural households that are exposed to fluctuating markets and increasing climate stressors and thus very unstable incomes; Thus, households often opt into mining even if it would have negative effects on themselves or others --> the attractive part is the income they can generate from it; in this study you are trying to find out if the households that are exposed to mining areas are better off in terms of (i think) credit access or non-farming related income \n\nWhat you cannot establish is causality; but you aim to detect some correlational directions \n\nBecause you do not establish causality, it is even more important to discuss your findings in view of the existing literature - which channels does the literature detect/ suggest? How could (illegal) mining activities influence your income, resilience or livelihood \n\nWhat makes it even more interesting imo is that Ghana has this very specific case of illegal gold mining (Gallamsey), where the activity you are engaging in is not only harmful, but also illegal - when you later describe the context, you need to explain a bit about the setting and how the enforcement looks like or lacks, and what makes it still attractive despite these strong negative incentives",
+      "htmlContent": "here, you create kind of a loop: mining increases environmental damage, which is bad for agricultural, thus you need to invest in sustainable practices (to support your production??), and for that you need to generate income from mining --&gt; confusion <br><br>What I like is working out the trade-off that you already hint towards: (illegal) mining is an environmental harmful practice that has externalities on other livelihoods around the exposed areas or even further downstream; nevertheless it can be livelihood supporting for rural households that are exposed to fluctuating markets and increasing climate stressors and thus very unstable incomes; Thus, households often opt into mining even if it would have negative effects on themselves or others --&gt; the attractive part is the income they can generate from it; in this study you are trying to find out if the households that are exposed to mining areas are better off in terms of (i think) credit access or non-farming related income <br><br>What you cannot establish is causality; but you aim to detect some correlational directions <br><br>Because you do not establish causality, it is even more important to discuss your findings in view of the existing literature - which channels does the literature detect/ suggest? How could (illegal) mining activities influence your income, resilience or livelihood <br><br>What makes it even more interesting imo is that Ghana has this very specific case of illegal gold mining (Gallamsey), where the activity you are engaging in is not only harmful, but also illegal - when you later describe the context, you need to explain a bit about the setting and how the enforcement looks like or lacks, and what makes it still attractive despite these strong negative incentives",
+      "createdTime": "2026-11-18T16:03:23.819Z",
+      "modifiedTime": "2026-11-18T16:03:23.819Z",
+      "resolved": false,
+      "anchor": "kix.t4uluj9ynxm0",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "1.2 Research problem"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.toNVjIiJi5W2g1YHbEPluQ",
+      "kind": "drive#comment",
+      "content": "i don't understand that part :(",
+      "htmlContent": "i don&#39;t understand that part :(",
+      "createdTime": "2026-11-18T15:51:46.705Z",
+      "modifiedTime": "2026-11-18T15:51:46.705Z",
+      "resolved": false,
+      "anchor": "kix.qudqfauo65wp",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "contraction of other livelihood"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.LgMIN1-VNqDuLTdkJqdVxg",
+      "kind": "drive#comment",
+      "content": "i don't think cashew specialization is profitable, is there evidence on it? Cashew is highly exposed to droughts and strongly fluctuating markets, thus it makes sense to diversify",
+      "htmlContent": "i don&#39;t think cashew specialization is profitable, is there evidence on it? Cashew is highly exposed to droughts and strongly fluctuating markets, thus it makes sense to diversify",
+      "createdTime": "2026-11-18T15:51:06.418Z",
+      "modifiedTime": "2026-11-18T15:51:06.418Z",
+      "resolved": false,
+      "anchor": "kix.vmshvfx31vhn",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "profitable specializatio"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.6wiyUKbLqUqP82-vZQQj_Q",
+      "kind": "drive#comment",
+      "content": "incentives is a buzz word in economics that are used for moving behavior in a certain direction; it is a very broad term that can include non-monetary incentives like nudges, framing, norms and belief updating amongst many other, or monetary incentives like cash or in-kind transfers for a certain behavior, easing credit constraints, ... \n\nmining-related earnings are not part of incentives, because incentives are usually exogenous, while earnings are endogenous to the farmer - thus, this is an incorrect conclusion \n\nI think what you want to say is that it is not the farmers' preferences that drive adoption of susainable practices or opt out of environmentally deterioting activities like mining, but that it is an outcome of lack of alternatives and need for means to invest",
+      "htmlContent": "incentives is a buzz word in economics that are used for moving behavior in a certain direction; it is a very broad term that can include non-monetary incentives like nudges, framing, norms and belief updating amongst many other, or monetary incentives like cash or in-kind transfers for a certain behavior, easing credit constraints, ... <br><br>mining-related earnings are not part of incentives, because incentives are usually exogenous, while earnings are endogenous to the farmer - thus, this is an incorrect conclusion <br><br>I think what you want to say is that it is not the farmers&#39; preferences that drive adoption of susainable practices or opt out of environmentally deterioting activities like mining, but that it is an outcome of lack of alternatives and need for means to invest",
+      "createdTime": "2026-11-18T15:48:16.591Z",
+      "modifiedTime": "2026-11-18T15:48:16.591Z",
+      "resolved": false,
+      "anchor": "kix.lfrcipu3ns8i",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "incentives, constraints and access"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.P4S9F2M-3Si9K4PPnS2KTg",
+      "kind": "drive#comment",
+      "content": "what are sustainability initiatives?",
+      "htmlContent": "what are sustainability initiatives?",
+      "createdTime": "2026-11-18T15:42:25.425Z",
+      "modifiedTime": "2026-11-18T15:42:25.425Z",
+      "resolved": false,
+      "anchor": "kix.81ma1tflnp8w",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "sustainability initiatives"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.G_G2P3v6keLbRf72FtMgqg",
+      "kind": "drive#comment",
+      "content": "is this the case? Is there evidence on non-farming related income generation being used for investment in sustainable practices? It does sound like a logical conclusion but you need to support the claim \n\nlook for studies on income diversification in rural, resource-constrained settings and whether it is associated with increased investment to support resilience and adaptation",
+      "htmlContent": "is this the case? Is there evidence on non-farming related income generation being used for investment in sustainable practices? It does sound like a logical conclusion but you need to support the claim <br><br>look for studies on income diversification in rural, resource-constrained settings and whether it is associated with increased investment to support resilience and adaptation",
+      "createdTime": "2026-11-18T15:40:48.703Z",
+      "modifiedTime": "2026-11-18T15:40:48.703Z",
+      "resolved": false,
+      "anchor": "kix.dae3uk5jtdp5",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "Mining-related earnings may instead finance agricultural improvements"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.jpIT29vsk7F1GT8cwPBDsw",
+      "kind": "drive#comment",
+      "content": "Okay this is too abstract; I assume it translates to sth. like increasing pressure from climate stressors (droughts, floods etc) make it more \"attractive\" to a farmer to invest in erosion control or irrigation systems, but are an income-shock esp. to resource constrained households and thus limit their ability to adapt? why is confidence lost? \n\nIn general, in this part you need to cite existing literature and use their language; or if applicable, concrete examples",
+      "htmlContent": "Okay this is too abstract; I assume it translates to sth. like increasing pressure from climate stressors (droughts, floods etc) make it more &quot;attractive&quot; to a farmer to invest in erosion control or irrigation systems, but are an income-shock esp. to resource constrained households and thus limit their ability to adapt? why is confidence lost? <br><br>In general, in this part you need to cite existing literature and use their language; or if applicable, concrete examples",
+      "createdTime": "2026-11-18T15:36:54.653Z",
+      "modifiedTime": "2026-11-18T15:36:54.653Z",
+      "resolved": false,
+      "anchor": "kix.7slyvt528eb",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "Damage to productive assets may increase the value of protective action, yet reduce available resources or confidence in recovering long-term investments."
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.f9sNvGyrqZ0nIb-T2Y0t-w",
+      "kind": "drive#comment",
+      "content": "literature missing; look for econ studies in Top5 or top field like AJAE, JAE, AE, EARE, ERE, JEEM, and similar",
+      "htmlContent": "literature missing; look for econ studies in Top5 or top field like AJAE, JAE, AE, EARE, ERE, JEEM, and similar",
+      "createdTime": "2026-11-18T15:32:02.899Z",
+      "modifiedTime": "2026-11-18T15:32:02.899Z",
+      "resolved": false,
+      "anchor": "kix.dl1a91hnooyf",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "them"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.iLzHNYkjzMyVJD24-SUq_Q",
+      "kind": "drive#comment",
+      "content": "this will be proxied by credit access? need to take into account reverse causality; do people invest in mining because they have credit (e.g. buy safety clothing, work utensils, ...), or do they have credit because of a higher income through mining?",
+      "htmlContent": "this will be proxied by credit access? need to take into account reverse causality; do people invest in mining because they have credit (e.g. buy safety clothing, work utensils, ...), or do they have credit because of a higher income through mining?",
+      "createdTime": "2026-11-18T15:30:05.084Z",
+      "modifiedTime": "2026-11-18T15:30:05.084Z",
+      "resolved": false,
+      "anchor": "kix.6s9g7ns6i0xx",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "capacity to invest"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.hxZGh-QhS4mHH5XAJJNl5w",
+      "kind": "drive#comment",
+      "content": "if you do not have mining income info, then it'll be hard to examine income composition - it is fine here as contexutal information, but you later state it as your research question which is not true",
+      "htmlContent": "if you do not have mining income info, then it&#39;ll be hard to examine income composition - it is fine here as contexutal information, but you later state it as your research question which is not true",
+      "createdTime": "2026-11-18T15:28:54.079Z",
+      "modifiedTime": "2026-11-18T15:28:54.079Z",
+      "resolved": false,
+      "anchor": "kix.jqqc0ids3zet",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "alter both the composition of income"
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    },
+    {
+      "id": "doco.exzt4M6PHziWsfJgTcah0Q",
+      "kind": "drive#comment",
+      "content": "The way this part is framed hints more towards a general equilibrium model in which you model the welfare-enhancing allocation of agricultural production and mining - which is not the case imo\n\nyou need to include the precise outcome variables that you use from the data, e.g. linking household observations on income and credit access/ type of credit (?) and satellite-derived mining exposure [summary criteria on what is considered \"exposed\" or \"not exposed\"]",
+      "htmlContent": "The way this part is framed hints more towards a general equilibrium model in which you model the welfare-enhancing allocation of agricultural production and mining - which is not the case imo<br><br>you need to include the precise outcome variables that you use from the data, e.g. linking household observations on income and credit access/ type of credit (?) and satellite-derived mining exposure [summary criteria on what is considered &quot;exposed&quot; or &quot;not exposed&quot;]",
+      "createdTime": "2026-11-18T15:27:44.975Z",
+      "modifiedTime": "2026-11-18T15:27:44.975Z",
+      "resolved": false,
+      "anchor": "kix.rfbw47g3jelq",
+      "deleted": false,
+      "quotedFileContent": {
+        "mimeType": "text/html",
+        "value": "This proposal investigates that question among cashew-growing households in Ghana’s Bono and Bono East regions, linking household observations to satellite-derived mining exposure."
+      },
+      "author": {
+        "displayName": "Franziska Jäckel",
+        "emailAddress": null,
+        "me": false,
+        "photoLink": "//lh3.googleusercontent.com/a/ACg8ocKP_53h4Bry8j5_THWmSZCe5lcgrCGJIKeWi27UiEo_ZigDfw=s50-c-k-no"
+      },
+      "replies": []
+    }
+  ],
+  "nextPageToken": null,
+  "document_url": "https://docs.google.com/document/d/1s7vF_r95kV74uKq9xjLfwRoY6KdF1FEP5KNSmNgEvpI"
+}

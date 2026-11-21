@@ -1,0 +1,26 @@
+{
+  "verified_at": "2026-11-21",
+  "google_doc_id": "1hnU2aijXsFvDXWTUQdFacfINTt6iStp4OAF2XMCYbGs",
+  "drive_folder_id": "15xUbQYrW21ojS5nRbVi6KonkdonBs8WP",
+  "v1_comment_threads": 39,
+  "v1_replies": 3,
+  "suggestion_ids": 7,
+  "pages": 7,
+  "main_text_pages": 4,
+  "reference_pages": 2,
+  "measurement_table_pages": 1,
+  "main_words_including_headings": 2387,
+  "references": 19,
+  "prose_and_all_24_table_cells_match_drive": true,
+  "open_fields_intentional": true,
+  "raw_data_modified": false,
+  "questionnaire_item_definitions_supplied": false,
+  "original_overleaf_zip_sha256": "8eccf4278663ea8c48c5b374749e4b06ebcbc9d8cef9010472657d81411f5468",
+  "v2_md_sha256": "d8bcab9a7c42ab1964282976e3795da09bba6564652d552a200783bf898c22e7",
+  "notes": [
+    "Existing literature folder, Sheet and old outline remain in previous location; their move was rejected with cannotAddParent. Central index links originals.",
+    "V1 native document moved with its original ID and comments retained.",
+    "No comments resolved or replies sent.",
+    "Git synchronization is local; no push performed."
+  ]
+}
