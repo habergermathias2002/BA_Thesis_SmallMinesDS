@@ -1,0 +1,424 @@
+{
+  "date": "2026-11-29",
+  "purpose": "Measurement and data provenance for proposal; no hypothesis tests or regressions performed",
+  "files": [
+    {
+      "filename": "CarbonStudy_GAMEandQUESTIONNAIRE25.xlsx",
+      "sha256": "9f864fda3bcf6c04e24858617e9d3259e748a4f650ad66b0506f8fb373b6ed44",
+      "bytes": 141904
+    },
+    {
+      "filename": "Data_CarbonFarming_MATHIAS.xlsx",
+      "sha256": "8523182ec8d7650c1252870c8c9562ada585c48d44e7d6e9edd25c416b4a316b",
+      "bytes": 355132
+    },
+    {
+      "filename": "Data_CarbonFarming_Linked.xlsx",
+      "sha256": "bb69492e8a78d4fc38432af2af590700ab6d14c6ed66cbd429158656e0999cf5",
+      "bytes": 489516
+    },
+    {
+      "filename": "Data_CarbonFarming_Linked.csv",
+      "sha256": "b00fcf12219561f3765063859239f65ae2be93054185592093b56c4948959862",
+      "bytes": 466938
+    }
+  ],
+  "source_rows": 411,
+  "original_columns": 290,
+  "linked_columns": 294,
+  "unique_record_keys": 411,
+  "additional_linked_columns": [
+    "dist_to_galamsey_km",
+    "dist_to_galamsey_min50px_km",
+    "galamsey_area_5km_ha",
+    "galamsey_area_20km_ha"
+  ],
+  "comparisons": {
+    "original_vs_linked_shared_fields": {
+      "mismatching_columns": {},
+      "same_key_order": true
+    },
+    "linked_excel_vs_csv": {
+      "mismatching_columns": {},
+      "same_key_order": true
+    }
+  },
+  "time_range": {
+    "start_min": "2025-11-09 19:31:34.614000",
+    "start_max": "2025-11-29 10:47:29.508000",
+    "records_before_2025_11_10": 3
+  },
+  "sample_quality": {
+    "community_labels": 9,
+    "community_missing": 1,
+    "cashew_farm_screen_missing": 84,
+    "cashew_farm_screen_explicit_no": 0,
+    "income_valid_1_to_4": 411,
+    "agroforestry_valid_0_1": 410,
+    "sust_participation_valid_0_1": 410,
+    "credit_response_valid_0_1": 411,
+    "worry_valid_1_to_10": 405,
+    "worry_missing": 5,
+    "worry_out_of_range_nonmissing": 1,
+    "gps_accuracy_gt100m": 5,
+    "gps_accuracy_gt1000m": 4,
+    "gps_accuracy_max_m": 2200.0,
+    "all_four_exposures_present": 411,
+    "source_data_quality_flag_1": 11,
+    "farm_size_missing": 330
+  },
+  "form_versions": {
+    "questionnaire_settings_version": "2603161519",
+    "observed_export_versions": [
+      2511082309,
+      2511100711,
+      2511101417,
+      2511121124,
+      2511131937,
+      2511131950
+    ]
+  },
+  "user_clarification": "Interview locations varied, but usually were in villages and NOT directly on farms; user message 2026-11-29.",
+  "items": [
+    {
+      "name": "int_GPS",
+      "type": "geopoint",
+      "label": "Geographics of the interview",
+      "hint": "GPS data will be determined automatically.",
+      "relevance": null,
+      "survey_row": 18,
+      "choices": []
+    },
+    {
+      "name": "gender",
+      "type": "select_one gender",
+      "label": "Gender of the respondent",
+      "hint": "",
+      "relevance": "",
+      "survey_row": 25,
+      "choices": [
+        {
+          "row": 8,
+          "code": "0",
+          "label": "Female"
+        },
+        {
+          "row": 9,
+          "code": "1",
+          "label": "Male"
+        }
+      ]
+    },
+    {
+      "name": "age",
+      "type": "integer",
+      "label": "Age of the respondent",
+      "hint": "",
+      "relevance": "",
+      "survey_row": 27,
+      "choices": []
+    },
+    {
+      "name": "education",
+      "type": "select_one education",
+      "label": "What is your highest educational degree?",
+      "hint": "Choose the highest level that the respondent has completed.",
+      "relevance": "",
+      "survey_row": 38,
+      "choices": [
+        {
+          "row": 34,
+          "code": "1",
+          "label": "No formal education"
+        },
+        {
+          "row": 35,
+          "code": "2",
+          "label": "Primary school"
+        },
+        {
+          "row": 36,
+          "code": "3",
+          "label": "Junior High School/ JSS/ JHS/ Form 4"
+        },
+        {
+          "row": 37,
+          "code": "4",
+          "label": "Senior High School/ SSS/ SHS/ \"A\" or \"O\" Level"
+        },
+        {
+          "row": 38,
+          "code": "5",
+          "label": "Vocational/ Technical training"
+        },
+        {
+          "row": 39,
+          "code": "6",
+          "label": "Teacher training college/ College of education"
+        },
+        {
+          "row": 40,
+          "code": "7",
+          "label": "Higher National Diploma"
+        },
+        {
+          "row": 41,
+          "code": "8",
+          "label": "University degree (Bachelor's)"
+        },
+        {
+          "row": 42,
+          "code": "9",
+          "label": "Postgraduate degree (Master's/ PhD)"
+        },
+        {
+          "row": 43,
+          "code": "99",
+          "label": "Other, please specify"
+        }
+      ]
+    },
+    {
+      "name": "farm_exp_cashew",
+      "type": "integer",
+      "label": "How many years of cashew farming experience do you have?",
+      "hint": null,
+      "relevance": "",
+      "survey_row": 323,
+      "choices": []
+    },
+    {
+      "name": "perc_cashew_income",
+      "type": "select_one cashew_income_perc",
+      "label": "What percentage of your household income comes from cashew?",
+      "hint": null,
+      "relevance": null,
+      "survey_row": 334,
+      "choices": [
+        {
+          "row": 97,
+          "code": 1,
+          "label": "< 25 %"
+        },
+        {
+          "row": 98,
+          "code": 2,
+          "label": "26 - 50 %"
+        },
+        {
+          "row": 99,
+          "code": 3,
+          "label": "51 - 75 % "
+        },
+        {
+          "row": 100,
+          "code": 4,
+          "label": "> 75 % "
+        }
+      ]
+    },
+    {
+      "name": "credit_access",
+      "type": "select_one yesno",
+      "label": "Do you currently receive any money from credit sources?",
+      "hint": "",
+      "relevance": "",
+      "survey_row": 343,
+      "choices": [
+        {
+          "row": 2,
+          "code": "1",
+          "label": "Yes"
+        },
+        {
+          "row": 3,
+          "code": "0",
+          "label": "No"
+        }
+      ]
+    },
+    {
+      "name": "credit_type",
+      "type": "select_multiple credit_source",
+      "label": "From which sources do you receive credit from?",
+      "hint": "Select all that apply.",
+      "relevance": "selected(${credit_access}, '1')",
+      "survey_row": 344,
+      "choices": [
+        {
+          "row": 60,
+          "code": "1",
+          "label": "Bank loan"
+        },
+        {
+          "row": 61,
+          "code": "2",
+          "label": "Microfinance loan"
+        },
+        {
+          "row": 62,
+          "code": "3",
+          "label": "Cooperative loan/ VSLA"
+        },
+        {
+          "row": 63,
+          "code": "4",
+          "label": "Government subsidy/ grant"
+        },
+        {
+          "row": 64,
+          "code": "5",
+          "label": "NGO/ Development fund"
+        },
+        {
+          "row": 65,
+          "code": "6",
+          "label": "Family or personal loan"
+        },
+        {
+          "row": 66,
+          "code": "7",
+          "label": "Mobile money"
+        },
+        {
+          "row": 67,
+          "code": "99",
+          "label": "Other, please specify"
+        }
+      ]
+    },
+    {
+      "name": "farm_size",
+      "type": "decimal",
+      "label": "How big is the area you have available for farming?",
+      "hint": "Add together the size of all plots available for farming.\n\nNote: This includes all food crops, not only cashew. ",
+      "relevance": "selected(${main_income}, '2')",
+      "survey_row": 350,
+      "choices": []
+    },
+    {
+      "name": "num_plots",
+      "type": "integer",
+      "label": "How many cashew plots do you have? ",
+      "hint": "Refers tp the different locations that the farmer farms cashew on.",
+      "relevance": null,
+      "survey_row": 356,
+      "choices": []
+    },
+    {
+      "name": "agroforestry",
+      "type": "select_one yesno",
+      "label": "Agroforestry (associate cashew with tree species, e.g., Shea, Néré, Mango, tree legumes)",
+      "hint": null,
+      "relevance": null,
+      "survey_row": 384,
+      "choices": [
+        {
+          "row": 2,
+          "code": "1",
+          "label": "Yes"
+        },
+        {
+          "row": 3,
+          "code": "0",
+          "label": "No"
+        }
+      ]
+    },
+    {
+      "name": "land_ownership",
+      "type": "select_multiple land_arran",
+      "label": "What type of land do you use for your cashew farm?",
+      "hint": "Multiple answers possible.",
+      "relevance": null,
+      "survey_row": 388,
+      "choices": [
+        {
+          "row": 134,
+          "code": 1,
+          "label": "Own land"
+        },
+        {
+          "row": 135,
+          "code": 2,
+          "label": "Family land"
+        },
+        {
+          "row": 136,
+          "code": 3,
+          "label": "Rented/ leased land from community"
+        },
+        {
+          "row": 137,
+          "code": 99,
+          "label": "Other, please specify"
+        }
+      ]
+    },
+    {
+      "name": "sust_participation",
+      "type": "select_one yesno",
+      "label": "Have you participated in any sustainable farming project in the past?",
+      "hint": null,
+      "relevance": null,
+      "survey_row": 415,
+      "choices": [
+        {
+          "row": 2,
+          "code": "1",
+          "label": "Yes"
+        },
+        {
+          "row": 3,
+          "code": "0",
+          "label": "No"
+        }
+      ]
+    },
+    {
+      "name": "worry_env",
+      "type": "integer",
+      "label": "On a scale from 1 to 10, how much do you believe environmental problems (e.g., climate change, soil degradation, water pollution) are a serious concern?",
+      "hint": "1 = Not a concern at all, 10 = Extremely serious concern",
+      "relevance": null,
+      "survey_row": 418,
+      "choices": []
+    }
+  ],
+  "existing_analysis_scope": {
+    "outcomes": [
+      "perc_cashew_income",
+      "worry_env",
+      "sust_participation"
+    ],
+    "controls_in_coefficient_tables": [
+      "age",
+      "gender",
+      "education",
+      "num_plots",
+      "owns_land",
+      "farm_exp"
+    ],
+    "specifications": [
+      "A_district_FE",
+      "B_no_district_FE"
+    ],
+    "estimator_documented": "OLS; binary participation as linear probability model",
+    "standard_errors_documented": "community-clustered; 9 clusters",
+    "agroforestry_substitution": false,
+    "evidence": [
+      "00_Mathias_contribution/METHODOLOGY.md section 11",
+      "00_Mathias_contribution/reports/08_Econometric_Analysis_area5km/tables/regression_coefficients_full.csv"
+    ],
+    "limitation": "Referenced original econometric scripts are absent from this checkout; transformation of owns_land and farm_exp not reconstructed."
+  },
+  "user_clarification_2026_11_29": {
+    "omit_from_proposal": [
+      "sample-count discrepancy and exclusions",
+      "quality flags and missing screening fields"
+    ],
+    "no_subsequent_questionnaire_changes_confirmed": true,
+    "remaining_yellow_proposal_note": "spatial checks",
+    "raw_data_or_regressions_changed": false
+  }
+}

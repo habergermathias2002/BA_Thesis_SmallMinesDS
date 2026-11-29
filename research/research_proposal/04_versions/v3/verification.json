@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-29",
+  "version": "V3",
+  "main_word_count_including_title_metadata_and_headings": 1929,
+  "main_sections": 4,
+  "subsections": 0,
+  "references": 15,
+  "word": {
+    "main_pages": 4,
+    "reference_pages": 2,
+    "appendix_pages": 1,
+    "total_pages": 7,
+    "renderer": "Bundled LibreOffice via documents/render_docx.py",
+    "all_pages_visually_inspected": true,
+    "native_omml_equations": true,
+    "main_text_blocks_verified_against_markdown": 24,
+    "all_references_verified_against_register": true,
+    "yellow_open_cells": 5
+  },
+  "overleaf": {
+    "main_pages": 5,
+    "reference_pages": 2,
+    "appendix_pages": 1,
+    "total_pages": 8,
+    "compiler_checked": "Tectonic 0.17.0 (XeTeX); pdfLaTeX not locally executed",
+    "all_pages_visually_inspected": true,
+    "overfull_boxes": 0,
+    "missing_glyph_warnings": 0,
+    "template_class_and_logo_unchanged": true,
+    "zip_crc_and_contents_verified": true,
+    "zip_files": [
+      "README.md",
+      "thesis.tex",
+      "thesisclass.cls",
+      "references_apa.tex",
+      "references.bib",
+      "logos/UniPassau_logo.pdf"
+    ]
+  },
+  "scope": {
+    "raw_data_changed": false,
+    "models_reestimated": false,
+    "drive_v2_changed": false,
+    "git_commit_created": false,
+    "git_push_performed": false,
+    "multiple_testing_in_proposal": false,
+    "multiple_testing_backlog": "../../02_working_materials/ANALYSIS_BACKLOG.md"
+  },
+  "sha256": {
+    "original_zip": "2bf5e4a5789b2c1f8e44620e9fb835208d35c57a43af6be23e8959de4181dc3b",
+    "markdown": "7ee074302dcc6b9acddd8c9d21d616e68d80dd5b02f8882672d9eadb6f91cdd7",
+    "docx": "2adae85077d8719dd68c0b1e0884501f6e08f0b77cf3e96d49479e6feae2fe4f",
+    "overleaf_zip": "23c7683cdcd19df386c4230746548f59e18d44725eb9c8ea69617d5010247bf1",
+    "template_class": "7e6991215557999cc5f5690937566974f4f6c48cfc71a9737dacd0537941bfb9",
+    "overleaf_compiled_pdf_qa_only": "ef10c11c0667392262c76c7b16f2f0efb9c3fc35a2454b060b2645d17f625be3"
+  }
+}

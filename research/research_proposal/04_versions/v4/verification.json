@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-29",
+  "version": "V4",
+  "main_word_count_including_title_metadata_and_headings": 2029,
+  "main_sections": 4,
+  "references": 15,
+  "appendix_data_rows": 7,
+  "yellow_review_cells": 0,
+  "main_blocks_verified": 26,
+  "references_and_table_cells_verified": true,
+  "word": {
+    "main_pages": 5,
+    "reference_pages": 2,
+    "appendix_pages": 2,
+    "total_pages": 9,
+    "all_pages_visually_inspected": true,
+    "verification_note": "Pages 1-5 rerendered and inspected after title change; pages 6-9 unchanged from previous render."
+  },
+  "latex": {
+    "main_pages": 5,
+    "reference_pages": 2,
+    "appendix_pages": 2,
+    "total_pages": 13,
+    "all_pages_visually_inspected": true,
+    "cover_pages": 1,
+    "abstract_pages": 1,
+    "declaration_pages": 1,
+    "ai_documentation_pages": 1
+  },
+  "latex_compiler": "Tectonic/XeTeX; pdfLaTeX not locally executed",
+  "overfull_boxes": 0,
+  "missing_glyphs": 0,
+  "original_class_and_logo_unchanged": true,
+  "zip_crc_verified": true,
+  "zip_files": [
+    "README.md",
+    "thesis.tex",
+    "thesisclass.cls",
+    "references_apa.tex",
+    "references.bib",
+    "logos/UniPassau_logo.pdf"
+  ],
+  "scope": {
+    "existing_outcomes_retained": [
+      "perc_cashew_income",
+      "sust_participation",
+      "worry_env"
+    ],
+    "agroforestry_substituted": false,
+    "raw_data_changed": false,
+    "raw_data_included": false,
+    "new_regressions": false,
+    "drive_changed": false,
+    "commit_or_push": false
+  },
+  "sha256": {
+    "markdown": "deed042e8b8de4897e3c5c1cc244b938d84c8417135f438d028046d0ad0696cb",
+    "word": "f212a62f9cfe147ad45a095645fd130ca6c4c5a6335731866c35174853d1d0ba",
+    "overleaf_zip": "b96149d282a3f92c9289ffb25fa0eb685b74bac2c875b76e8656a643086911b4",
+    "template_class": "7e6991215557999cc5f5690937566974f4f6c48cfc71a9737dacd0537941bfb9",
+    "compiled_latex_pdf_qa_only": "c2ec963069ab69c33ae8f09ba88adfccc7ad38b311cec572db37c29d59649a19"
+  },
+  "printed_version_label": false,
+  "overleaf_update_status": "Final thesis.tex uploaded and compiled successfully in Overleaf on 2026-11-29; 13 pages; cover and unhighlighted spatial-measurement appendix visually verified.",
+  "overleaf_project_url": "https://www.overleaf.com/project/6a6b1872aef573614a552632",
+  "title": "A Geospatial Assessment of Artisanal and Small-Scale Gold Mining Exposure and Its Associations with Smallholder Farmers in Ghana"
+}

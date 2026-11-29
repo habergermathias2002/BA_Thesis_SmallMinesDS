@@ -1,0 +1,22 @@
+{
+  "document": "https://docs.google.com/document/d/1KpYCgBZReprv78k08cLgBkRuRVMPcb7JqUijOg6U4Fo",
+  "comments": [
+    {
+      "id": "doco.Efe2t-IZu4v9zup2sI40DA",
+      "createdTime": "2026-11-29T17:01:34.548Z",
+      "content": "Sehr guter ABsatz! Füge hier hinzu, dass das der vorläufige plan ist und das modell noch um robustness checks etc. erweitert wird (nennen 1-2 beispiele dafür)",
+      "quotedText": "The analysis will first describe missing observations and exposure variation within and between communities. The main linear specification will be:\nYᵢ = α + βEᵢ + Xᵢ′γ + δd(i) + εᵢ.\nYᵢ will denote the income-category code or participation indicator, Eᵢ mining exposure, and Xᵢ age, gender, education, number of cashew plots, land ownership and farming experience. District effects δd(i) will account for broad location differences; estimates without them will show the importance of that adjustment. This common specification provides a transparent comparison across outcomes. For participation, it is a linear probability model, with β measuring the change in probability per unit of exposure. For income, β measures a shift in category codes, not percentage points of income. An ordered-logit model will assess sensitivity to treating the income categories as equally spaced and report predicted category probabilities; a binary logit will provide a corresponding participat…"
+    },
+    {
+      "id": "doco.1TlUYO0cwUERYXnh3wBNFg",
+      "createdTime": "2026-11-29T16:58:02.474Z",
+      "content": "lass uns das als einleitung nehmen - ggf. den zweiten mit dem ersten absatz tauschen und entsprechend leicht umformulieren inhaltlich passts so",
+      "quotedText": "In Ghana, artisanal and small-scale gold mining is economically substantial. The small-scale sector accounted for 39.4% of reported gold output in 2024 (Ghana Chamber of Mines, 2025)."
+    }
+  ],
+  "implemented": [
+    "Ghana context moved to opening; small-scale focus preserved.",
+    "Model explicitly preliminary; examples of robustness checks added without repeating later paragraph."
+  ],
+  "commentsResolved": false
+}

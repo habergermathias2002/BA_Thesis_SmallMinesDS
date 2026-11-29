@@ -1,0 +1,1220 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        28
+      ]
+    ],
+    "date-time": "2026-11-28T00:53:04Z",
+    "timestamp": 1795827184365,
+    "version": "4.11.3"
+  },
+  "reference-count": 49,
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2026-01-01T00:00:00Z",
+        "timestamp": 1767225600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0/legalcode"
+    }
+  ],
+  "funder": [
+    {
+      "name": "National Aeronautics and Space Administration",
+      "award": [
+        "80MSFC22M004"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "80MSFC22M004"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "https://ror.org/027ka1x80",
+          "id-type": "ROR",
+          "asserted-by": "crossref"
+        }
+      ]
+    },
+    {
+      "name": "Gauss Centre for Supercomputing e.V",
+      "id": [
+        {
+          "id": "https://ror.org/0585fsj26",
+          "id-type": "ROR",
+          "asserted-by": "crossref"
+        }
+      ]
+    },
+    {
+      "name": "NASA",
+      "award": [
+        "80NSSC24K1562"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "80NSSC24K1562"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "https://ror.org/027ka1x80",
+          "id-type": "ROR",
+          "asserted-by": "crossref"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "IEEE Trans. Geosci. Remote Sensing"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "DOI": "10.1109/tgrs.2025.3642610",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2025,
+        12,
+        11
+      ]
+    ],
+    "date-time": "2025-12-11T18:45:33Z",
+    "timestamp": 1765478733000
+  },
+  "page": "1-20",
+  "source": "Crossref",
+  "is-referenced-by-count": 111,
+  "title": [
+    "Prithvi-EO-2.0: A Versatile Multitemporal Foundation Model for Earth Observation Applications"
+  ],
+  "prefix": "10.1109",
+  "volume": "64",
+  "author": [
+    {
+      "given": "Daniela",
+      "family": "Szwarcman",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "IBM Research"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-8186-6361",
+      "authenticated-orcid": false,
+      "given": "Sujit",
+      "family": "Roy",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "NASA Marshall Space Flight Center",
+          "place": [
+            "Huntsville, AL, USA"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Paolo",
+      "family": "Fraccaro",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "IBM Research"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Thorsteinn Eli",
+      "family": "Gislason",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of Iceland",
+          "place": [
+            "Reykjavik, Iceland"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Benedikt",
+      "family": "Blumenstiel",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "IBM Research"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Rinki",
+      "family": "Ghosal",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of Alabama in Huntsville",
+          "place": [
+            "Huntsville, AL, USA"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Pedro Henrique",
+      "family": "de Oliveira",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "IBM Research"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Joao Lucas",
+      "family": "de Sousa Almeida",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "IBM Research"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-4089-972X",
+      "authenticated-orcid": false,
+      "given": "Rocco",
+      "family": "Sedona",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Jülich Supercomputing Centre, Forschungszentrum Jülich",
+          "place": [
+            "Jülich, Germany"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8563-1503",
+      "authenticated-orcid": false,
+      "given": "Yanghui",
+      "family": "Kang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Virginia Tech",
+          "place": [
+            "Blacksburg, VA, USA"
+          ],
+          "department": [
+            "Department of Biological Systems Engineering"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-5701-760X",
+      "authenticated-orcid": false,
+      "given": "Srija",
+      "family": "Chakraborty",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Universities Space Research Association"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sizhe",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Arizona State University",
+          "place": [
+            "Tempe, AZ, USA"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Carlos",
+      "family": "Gomes",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "IBM Research"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ankur",
+      "family": "Kumar",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of Alabama in Huntsville",
+          "place": [
+            "Huntsville, AL, USA"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Vishal",
+      "family": "Gaur",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of Alabama in Huntsville",
+          "place": [
+            "Huntsville, AL, USA"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Myscon",
+      "family": "Truong",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Oregon State University",
+          "place": [
+            "Corvallis, OR, USA"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Denys",
+      "family": "Godwin",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Clark University",
+          "place": [
+            "Worcester, MA, USA"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sam",
+      "family": "Khallaghi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Clark University",
+          "place": [
+            "Worcester, MA, USA"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0000-3172-996X",
+      "authenticated-orcid": false,
+      "given": "Hyunho",
+      "family": "Lee",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Arizona State University",
+          "place": [
+            "Tempe, AZ, USA"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-8923-1213",
+      "authenticated-orcid": false,
+      "given": "Chia-Yu",
+      "family": "Hsu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Arizona State University",
+          "place": [
+            "Tempe, AZ, USA"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ata Akbari",
+      "family": "Asanjan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Universities Space Research Association"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Besart",
+      "family": "Mujeci",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Universities Space Research Association"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Disha",
+      "family": "Shidham",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Universities Space Research Association"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Rufai Omowunmi",
+      "family": "Balogun",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Clark University",
+          "place": [
+            "Worcester, MA, USA"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Venkatesh",
+      "family": "Kolluru",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of Alabama in Huntsville",
+          "place": [
+            "Huntsville, AL, USA"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Trevor",
+      "family": "Keenan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of California, Berkeley",
+          "place": [
+            "Berkeley, CA, USA"
+          ],
+          "department": [
+            "Department of Environmental Science, Policy, and Management"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-7566-7561",
+      "authenticated-orcid": false,
+      "given": "Paulo",
+      "family": "Arevalo",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Boston University",
+          "place": [
+            "Boston, MA, USA"
+          ],
+          "department": [
+            "Department of Earth and Environment"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-2237-9499",
+      "authenticated-orcid": false,
+      "given": "Wenwen",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Arizona State University",
+          "place": [
+            "Tempe, AZ, USA"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5662-3643",
+      "authenticated-orcid": false,
+      "given": "Hamed",
+      "family": "Alemohammad",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Clark University",
+          "place": [
+            "Worcester, MA, USA"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Pontus",
+      "family": "Olofsson",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "NASA Marshall Space Flight Center",
+          "place": [
+            "Huntsville, AL, USA"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-9489-9392",
+      "authenticated-orcid": false,
+      "given": "Timothy",
+      "family": "Mayer",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of Alabama in Huntsville",
+          "place": [
+            "Huntsville, AL, USA"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Christopher",
+      "family": "Hain",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "NASA Marshall Space Flight Center",
+          "place": [
+            "Huntsville, AL, USA"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Robert",
+      "family": "Kennedy",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Oregon State University",
+          "place": [
+            "Corvallis, OR, USA"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Bianca",
+      "family": "Zadrozny",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "IBM Research"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "David",
+      "family": "Bell",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Universities Space Research Association"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3239-9904",
+      "authenticated-orcid": false,
+      "given": "Gabriele",
+      "family": "Cavallaro",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of Iceland",
+          "place": [
+            "Reykjavik, Iceland"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Campbell",
+      "family": "Watson",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "IBM Research"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-5087-6903",
+      "authenticated-orcid": false,
+      "given": "Manil",
+      "family": "Maskey",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "NASA Marshall Space Flight Center",
+          "place": [
+            "Huntsville, AL, USA"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-0647-1941",
+      "authenticated-orcid": false,
+      "given": "Rahul",
+      "family": "Ramachandran",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "NASA Marshall Space Flight Center",
+          "place": [
+            "Huntsville, AL, USA"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Juan Bernabe",
+      "family": "Moreno",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "IBM Research"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "263",
+  "reference": [
+    {
+      "key": "ref1",
+      "first-page": "2",
+      "article-title": "Artificial intelligence to advance Earth observation: A review of models, recent trends, and pathways forward",
+      "author": "Tuia",
+      "year": "2025",
+      "journal-title": "IEEE Geosci. Remote Sens. Mag."
+    },
+    {
+      "key": "ref2",
+      "article-title": "On the opportunities and risks of foundation models",
+      "author": "Bommasani",
+      "year": "2021",
+      "journal-title": "arXiv:2108.07258"
+    },
+    {
+      "key": "ref3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.52202/068431-0015"
+    },
+    {
+      "key": "ref4",
+      "article-title": "Lightweight, pre-trained transformers for remote sensing timeseries",
+      "author": "Tseng",
+      "year": "2023",
+      "journal-title": "arXiv:2304.14065"
+    },
+    {
+      "key": "ref5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/JSTARS.2024.3358066"
+    },
+    {
+      "key": "ref6",
+      "article-title": "Neural plasticity-inspired multimodal foundation model for Earth observation",
+      "author": "Xiong",
+      "year": "2024",
+      "journal-title": "arXiv:2403.15356"
+    },
+    {
+      "key": "ref7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-031-73397-0_17"
+    },
+    {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCV51070.2023.01538"
+    },
+    {
+      "key": "ref9",
+      "article-title": "Foundation models for generalist geospatial artificial intelligence",
+      "author": "Jakubik",
+      "year": "2023",
+      "journal-title": "arXiv:2310.18660"
+    },
+    {
+      "key": "ref10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.52202/075280-2223"
+    },
+    {
+      "key": "ref11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCV51070.2023.00378"
+    },
+    {
+      "key": "ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MGRS.2023.3281651"
+    },
+    {
+      "key": "ref13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.rse.2018.09.002"
+    },
+    {
+      "key": "ref14",
+      "volume-title": "Copernicus Global Land Service: Land Cover 100 m: Collection 3: Epoch 2019: Globe",
+      "author": "Buchhorn",
+      "year": "2020"
+    },
+    {
+      "key": "ref15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1093/biosci/bix014"
+    },
+    {
+      "key": "ref16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/CVPR52688.2022.01553"
+    },
+    {
+      "key": "ref17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.52202/068431-0732"
+    },
+    {
+      "key": "ref18",
+      "article-title": "An image is worth 16×16 words: Transformers for image recognition at scale",
+      "volume-title": "Proc. Int. Conf. Learn. Represent.",
+      "author": "Dosovitskiy"
+    },
+    {
+      "key": "ref19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.52202/068431-2605"
+    },
+    {
+      "key": "ref20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.48550/ARXIV.1706.03762"
+    },
+    {
+      "key": "ref21",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.17815/jlsrf-7-183"
+    },
+    {
+      "key": "ref22",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-319-24574-4_28"
+    },
+    {
+      "key": "ref23",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-030-01228-1_26"
+    },
+    {
+      "key": "ref24",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/CVPRW50498.2020.00113"
+    },
+    {
+      "key": "ref25",
+      "volume-title": "Burned Area Emergency Response Treatments Catalog",
+      "author": "Napper",
+      "year": "2006"
+    },
+    {
+      "key": "ref26",
+      "article-title": "LoRA: Low-rank adaptation of large language models",
+      "author": "Hu",
+      "year": "2021",
+      "journal-title": "arXiv:2106.09685"
+    },
+    {
+      "key": "ref27",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/JSTARS.2022.3220845"
+    },
+    {
+      "key": "ref28",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/CVPR.2018.00464"
+    },
+    {
+      "key": "ref29",
+      "article-title": "SGDR: Stochastic gradient descent with warm restarts",
+      "author": "Loshchilov",
+      "year": "2016",
+      "journal-title": "arXiv:1608.03983"
+    },
+    {
+      "key": "ref30",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-030-00889-5_1"
+    },
+    {
+      "key": "ref31",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3615886.3627747"
+    },
+    {
+      "key": "ref32",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/LGRS.2024.3454319"
+    },
+    {
+      "key": "ref33",
+      "article-title": "HLS multi temporal crop classification",
+      "author": "Cecil",
+      "year": "2023"
+    },
+    {
+      "key": "ref34",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/JSTARS.2024.3435081"
+    },
+    {
+      "key": "ref35",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41597-020-00675-z"
+    },
+    {
+      "key": "ref36",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCV48922.2021.00676"
+    },
+    {
+      "key": "ref37",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICCV48922.2021.00483"
+    },
+    {
+      "key": "ref38",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-030-65742-0_12"
+    },
+    {
+      "key": "ref39",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.52202/075280-0896"
+    },
+    {
+      "key": "ref40",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41558-023-01867-2"
+    },
+    {
+      "key": "ref41",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1111/gcb.14807"
+    },
+    {
+      "key": "ref42",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5194/bg-17-1343-2020"
+    },
+    {
+      "key": "ref43",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5194/essd-17-3009-2025"
+    },
+    {
+      "key": "ref44",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41597-020-0534-3"
+    },
+    {
+      "key": "ref45",
+      "volume-title": "Warm Winter 2020 Ecosystem Eddy Covariance Flux Product for 73 Stations in FLUXNET–Release 2022-1 (Version 1.0)",
+      "year": "2022"
+    },
+    {
+      "key": "ref46",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-94-007-7969-3_5"
+    },
+    {
+      "issue": "6",
+      "key": "ref47",
+      "doi-asserted-by": "crossref",
+      "first-page": "834",
+      "DOI": "10.3390/s16060834",
+      "article-title": "Estimating forest aboveground biomass by combining optical and SAR data: A case study in Genhe, inner Mongolia, China",
+      "volume": "16",
+      "author": "Shao",
+      "year": "2016",
+      "journal-title": "Sensors"
+    },
+    {
+      "issue": "22",
+      "key": "ref48",
+      "doi-asserted-by": "crossref",
+      "first-page": "5079",
+      "DOI": "10.5194/bg-21-5079-2024",
+      "article-title": "X-BASE: The first terrestrial carbon and water flux products from an extended data-driven scaling framework, FLUXCOM-X",
+      "volume": "21",
+      "author": "Nelson",
+      "year": "2024",
+      "journal-title": "Biogeosciences"
+    },
+    {
+      "key": "ref49",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.agrformet.2021.108350"
+    }
+  ],
+  "container-title": [
+    "IEEE Transactions on Geoscience and Remote Sensing"
+  ],
+  "original-title": [],
+  "link": [
+    {
+      "URL": "http://xplorestaging.ieee.org/ielx8/36/11333908/11296896.pdf?arnumber=11296896",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        24
+      ]
+    ],
+    "date-time": "2026-09-24T16:07:22Z",
+    "timestamp": 1790266042000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://ieeexplore.ieee.org/document/11296896/"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "references-count": 49,
+  "URL": "https://doi.org/10.1109/tgrs.2025.3642610",
+  "relation": {},
+  "ISSN": [
+    "0196-2892",
+    "1558-0644"
+  ],
+  "issn-type": [
+    {
+      "value": "0196-2892",
+      "type": "print"
+    },
+    {
+      "value": "1558-0644",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  }
+}

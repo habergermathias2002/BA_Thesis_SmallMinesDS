@@ -1,0 +1,96 @@
+% Main file: thesis.tex. Default Overleaf compiler: pdfLaTeX.
+% The supplied thesisclass.cls is unchanged. Compatibility for local XeTeX QA:
+\RequirePackage{iftex}
+\ifXeTeX
+  \RequirePackage[xetex]{graphicx}
+  \makeatletter\@namedef{opt@graphicx.sty}{xetex,pdftex}\makeatother
+\fi
+\documentclass{thesisclass}
+\usepackage{mathptmx}
+\usepackage{amsmath,amssymb,tabularx,array,colortbl,xurl}
+\urlstyle{same}
+\setkomafont{disposition}{\bfseries}
+\hypersetup{hidelinks}
+\renewcommand{\thesection}{\arabic{section}}
+\setlength{\emergencystretch}{2em}
+\title{Mapping mining exposure and cashew livelihoods in Ghana}
+\author{Mathias Haberger}
+\reviewer{Dr. Terese Venus}
+\advisor{Franziska Jäckel}
+\institute{Bioeconomy Economics Research Group}
+\date{29.11.2026}
+\begin{document}
+\begin{center}
+{\Large\bfseries Mapping mining exposure and cashew livelihoods in Ghana\par}
+\vspace{5pt}
+Research proposal\quad Mathias Haberger\quad 29 November 2026
+\end{center}
+
+
+\section{Introduction}
+
+Gold mining and farming draw on the same land and labour, but they can also support the same household. Small-scale mining may damage farmland and water while providing earnings when agriculture does not cover household needs. Ofosu et al. (2020) document both agricultural losses and complementarities; Hilson (2016) argues that treating mining as an isolated activity overlooks its place in rural livelihoods. For cashew growers, this tension raises two related questions: how does proximity to mining correlate with reliance on cashew income, and with the use of agricultural practices that maintain their farms?
+
+Ghana is an important setting for these questions. Small-scale mining accounted for 39.4\% of reported gold output in 2024, according to the Ghana Chamber of Mines (2025), which uses exports through licensed buyers as a production proxy. This includes legal production. The term \textit{galamsey} commonly refers to illegal mining, whose extent cannot be inferred from that statistic or from satellite images alone. An audit of reclamation at small-scale mining sites documents shortcomings in regulatory monitoring and enforcement (Ghana Audit Service, 2021). Environmental damage can therefore coexist with a substantial source of rural earnings.
+
+The study focuses on surveyed cashew growers in Bono and Bono East. Cashew orchards commit land and investment over several years, making decisions about farm maintenance relevant beyond a single harvest. Research in Ghana's forest--savannah transition zone identifies uncertainty about cashew markets (Hashmiu et al., 2022), while farmers in Jaman North report difficulties obtaining credit, tools and institutional support for climate-smart practices (Baffour-Ata et al., 2025). These regions are not an unstudied setting. The contribution is more specific: to extend geographically concentrated mining research by examining spatial mining exposure alongside cashew dependence and reported agricultural practices in the sampled communities. Producing that exposure measure is a substantial part of the work. I manually labelled satellite imagery and adapted an existing image model to the region, creating a map that can be linked to household locations.
+
+\section{Literature and hypotheses}
+
+Arag\'{o}n and Rud (2016) provide evidence for agricultural damage near large-scale gold mines in Ghana. Using an agricultural production function, they estimate a relative decline in total factor productivity of almost 40\% near mines between 1997 and 2005 and examine pollution against alternative explanations. This supports an agricultural-loss mechanism, but neither the magnitude nor the industrial-mining setting transfers directly to small-scale mining around cashew orchards. It also concerns productivity, not the share of household income earned from one crop. Vashold et al. (2026) compare upstream and downstream locations across African river networks and find lower peak vegetation downstream of mines. Their satellite outcome captures vegetation rather than household earnings; their design also shows why distance alone cannot describe all routes of exposure.
+
+The livelihood literature explains why agricultural damage need not produce a simple withdrawal from farming. Hilson (2016) describes households combining farming and mining and using mining earnings to support agriculture. Ofosu et al. (2020) similarly distinguish competition for land and labour from possible financial complementarities. Hilson and Garforth (2012) show how inadequate agricultural livelihoods can encourage entry into mining, making the direction of the relationship an empirical concern. These studies qualify the pollution argument: mining can be associated with both reduced farm earnings and resources that help sustain production.
+
+\begin{samepage}For H1, the relevant quantity is cashew income relative to total household income. Its share falls if cashew earnings decline while other earnings remain stable, or if non-cashew earnings grow faster. It can rise when other sources deteriorate more. Barrett et al. (2001) distinguish diversification driven by attractive opportunities from diversification prompted by hardship; a lower cashew share therefore does not itself establish improved livelihoods. \textbf{H1: Greater mapped mining exposure is associated with lower reported cashew-income dependence.} This directional expectation assumes that agricultural losses or expanding non-cashew opportunities dominate the opposing channels. The cited literature motivates that assumption without establishing it for these households. The survey outcome cannot identify mining earnings within the non-cashew share.\par\end{samepage}
+
+The second hypothesis concerns whether households report using the agricultural practice recorded in the questionnaire. The household perspective in Arag\'{o}n and Rud (2016) helps organise the argument: production choices depend on household resources as well as expected farm returns. However, a financing explanation alone is insufficient. In northern Ghana, Karlan et al. (2014) experimentally vary access to cash and rainfall-index insurance. Insurance encourages agricultural investment and riskier production choices, indicating that uninsured risk can constrain investment even when farmers can obtain additional funds. Goldstein and Udry (2008) identify a different constraint in Ghana: insecure land rights are associated with shorter fallows and lower productivity. Together, these studies distinguish the ability to pay for farm work from the expectation of benefiting from it.
+
+\begin{samepage}Baffour-Ata et al. (2025) bring this argument closer to the crop and region. Their study of 250 cashew farmers in Jaman North documents practices including mulching and mixed farming and reports resource and institutional barriers. It does not establish mining as the source of those barriers. \textbf{H2: Greater mapped mining exposure is associated with a lower probability of reporting the selected agricultural practice.} The expectation is that resource losses, competition for labour or uncertain farm returns outweigh possible financing from other work. Hilson's (2016) evidence provides a credible opposing channel, but does not demonstrate increased use of this particular practice. The interpretation will depend on the verified practice and its requirements: evidence about fallowing cannot automatically explain mulching or agroforestry. Both hypotheses guide two-sided tests and are explicitly informed by literature after earlier exploratory analyses, rather than presented as preregistered predictions.\par\end{samepage}
+
+\section{Data and analytical approach}
+
+The analysis links an existing survey to a mining map constructed from satellite imagery. The accompanying field-study manuscript describes 411 recruited farmers, of whom 410 met eligibility criteria, in nine communities surveyed in November 2025 (J\"{a}ckel et al., n.d.). Recruitment used extension officers' farmer lists. The observational sample will depend on valid outcomes and usable locations; exclusions made for the original experiment will not automatically apply here. Appendix A leaves the exact questionnaire wording, coding, reference periods and coordinate meaning open for confirmation. Reported practices will be distinguished from programme participation, and ordered income categories will not be converted into invented percentages.
+
+The mapping work begins with Sentinel-2 images from January 2025. I used Google Earth Engine to mask clouds, combine the remaining observations into a regional image and export six bands on a common 10-m grid. Three bands record visible light; the others provide information useful for distinguishing vegetation, soil and moisture. The common grid allows the images, labels and household locations to be aligned, although resampling does not give every band a native resolution of 10 m. The image predates the survey, so its suitability for each survey reference period must be checked.
+
+The starting model is Prithvi-EO-2.0-300M, developed for Earth observation (Szwarcman et al., 2026). A foundation model has already learned recurring patterns from a large collection of satellite images. It must still be taught which patterns identify mining in the intended setting. I first trained its classification component using SmallMinesDS, which supplies labelled imagery from southwestern Ghana (Ofori-Ampofo et al., 2025). This teaches the model to assign image pixels to mining or non-mining classes. Transferring it to Bono and Bono East requires local examples because differences in vegetation, exposed soil and image conditions can alter how mining appears.
+
+I created these local examples manually in QGIS. Using the 2025 imagery, I drew boundaries around areas with visible combinations of excavation, ponds and irregular cleared ground, converted these polygons into pixel labels and checked image overlays. This is visual interpretation rather than field verification: bare soil or construction may resemble mining, and boundaries can be uncertain. The final selection contains 65 image patches of 128 \(\times\) 128 pixels: 35 containing labelled mining and 30 without it. Keeping non-mining examples helps the model learn which exposed surfaces to reject. The labels, image windows and selection records are retained so that this work can be inspected and revised.
+
+Local fine-tuning then adjusts the model using those examples. Most of the pretrained model remains fixed; only its later layers and the component producing the mining map are updated. This limits how many parameters must be learned from the small local dataset. The existing split allocates 52 patches to training and 13 to validation. That validation set was also used to choose the model checkpoint, and nearby patches may contain similar landscape features. It therefore cannot establish accuracy across the whole region. Further assessment will use geographically separate reference areas and report missed mining, false detections and overlap between mapped and labelled footprints. Candidate mining sites and ordinary non-mining terrain both need coverage.
+
+The adapted model has been applied across the regional image to produce a georeferenced mining-score map. The existing household-linkage workflow retains pixels scoring at least 0.90 and removes connected groups smaller than ten pixels. A score of 0.90 is a classification threshold, not a verified 90\% probability that a site is mining. A stricter threshold can suppress false detections while missing real sites. Thresholds and minimum mapped sizes will therefore be varied to assess how classification decisions alter household exposure, rather than selecting the map that produces the strongest economic association.
+
+The primary exposure measure will be the mapped mining area within 5 km of each verified survey location, divided by the valid mapped buffer area. Existing nearest-mine distances and 20-km buffers provide comparisons, with additional buffer sizes considered as sensitivity checks. Five kilometres defines a local neighbourhood; it is not an estimated pollution radius. Missing image coverage will remain missing rather than count as no mining. Before interpreting proximity, I will confirm whether coordinates represent homes, farms or community locations. The resulting variable describes nearby mapped footprints, not household mining participation, measured pollution or the legal status of sites.
+
+For a binary practice outcome, logistic regression will estimate the probability of reporting that practice. Ordered logit will be used for cashew-income categories if their ordering is confirmed. Both models use the predictor \(\eta_i = \alpha + \beta E_i + \gamma^{\prime}X_i + \delta_{d_i}\), where \(E_i\) denotes exposure, \(X_i\) a small set of justified household characteristics and \(\delta_{d_i}\) district differences. For practices, \(\Pr(A_i=1)=\Lambda(\eta_i)\); for ordered income categories, \(\Pr(C_i\leq k)=\Lambda(\tau_k-\eta_i)\), with \(\Lambda\) the logistic function and \(\tau_k\) category thresholds. Coefficients are estimated separately for each outcome, and predicted probabilities will make the estimates interpretable. The ordered model's common-slope assumption will be checked. Exact variables and coding remain subject to Appendix A.
+
+Current credit access and assets may themselves reflect household choices or mining exposure, so they will not automatically be treated as controls. Credit and suitable attitude measures can be examined descriptively without relabelling them as investment or mining-related concern. With only nine communities, household numbers overstate the amount of independent spatial information. Small-sample inference and leave-one-community-out estimates will assess sensitivity to this limited clustering. The study estimates correlations: sorting, local economic conditions and measurement error prevent causal interpretation. Recruitment from cashew-farmer lists also limits generalisation to households that have left farming or were never registered. Public outputs will protect household locations.
+
+\section{Planned extension}
+
+The present proposal is based on the available Bono and Bono East survey and mapping work. The broader study is planned to include an additional dataset and a geospatial analysis for another region. Dataset, region and comparability criteria remain to be specified. That extension will assess whether the observed relationships recur elsewhere, using locally checked mining labels and harmonised outcome definitions where feasible.
+
+\clearpage\section*{References}\input{references_apa.tex}
+
+\clearpage\section*{Appendix A Measurement details to confirm}
+
+The yellow fields below will be completed from the questionnaire and codebook before finalising the empirical specifications.
+
+\begingroup\small\setstretch{1.05}
+\renewcommand{\arraystretch}{1.6}\setlength{\tabcolsep}{6pt}
+\arrayrulecolor{gray!40}
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.1cm}|>{\raggedright\arraybackslash}X|}
+\hline\rowcolor{gray!15}\textbf{Construct} & \textbf{Required information}\\\hline
+
+Cashew income dependence & \cellcolor{yellow!55}OPEN --- Exact item and identifier: \_\_\_\_\_\_. Response categories and coding: \_\_\_\_\_\_. Reference period: \_\_\_\_\_\_.\\\hline
+
+Agricultural practice & \cellcolor{yellow!55}OPEN --- Exact wording and named practice or practices: \_\_\_\_\_\_. Identifier and response options: \_\_\_\_\_\_. Current use or intention and reference period: \_\_\_\_\_\_.\\\hline
+
+Supplementary outcomes & \cellcolor{yellow!55}OPEN --- Credit item and meaning of access: \_\_\_\_\_\_. Attitude item and object assessed: \_\_\_\_\_\_. Scales and periods: \_\_\_\_\_\_.\\\hline
+
+Adjustment variables & \cellcolor{yellow!55}OPEN --- Available characteristics, timing, coding and missing-value rules: \_\_\_\_\_\_.\\\hline
+
+Spatial linkage and sample & \cellcolor{yellow!55}OPEN --- Coordinate source, meaning and accuracy: \_\_\_\_\_\_. Eligible linked sample and exclusions: \_\_\_\_\_\_. Temporal match with imagery: \_\_\_\_\_\_.\\\hline
+
+\end{tabularx}\endgroup\end{document}

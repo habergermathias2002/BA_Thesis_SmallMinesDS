@@ -1,10 +1,20 @@
 # Research Proposal — zentraler Projektordner
 
-Stand: 21. November 2026.
+**A Geospatial Assessment of Artisanal and Small-Scale Gold Mining Exposure and Its Associations with Smallholder Farmers in Ghana**
 
-**Aktuelle Arbeitsfassung:** [Proposal V2 in Google Docs](https://docs.google.com/document/d/1hnU2aijXsFvDXWTUQdFacfINTt6iStp4OAF2XMCYbGs/edit). Vier Seiten Haupttext, zwei Seiten APA-Literaturverzeichnis, eine Seite Variablentabelle. [PDF-Snapshot](https://drive.google.com/file/d/1lfBsg2xoBUY6mQ89Zwo6ZAG-ODwP2TbV/view). Die Fragebogen-/Codebook-Angaben bleiben auf Nutzerwunsch gelb markierte Leerstellen. Keine eigenen Ergebnisse oder neuen Datenanalysen.
+Stand: 29. November 2026. Aktuelle Fassung: **[current/](current/README.md)**.
 
-## Ordner und Inhalte
+- [Google Doc nach abschließendem Feedback](https://docs.google.com/document/d/1KpYCgBZReprv78k08cLgBkRuRVMPcb7JqUijOg6U4Fo/edit)
+- [Vollständiger Text](current/PROPOSAL.md), [PDF aus LaTeX](current/Research_Proposal.pdf), [LaTeX-Quellen](current/overleaf/thesis.tex) und [Overleaf-Paket](current/Research_Proposal_Overleaf.zip)
+- [Quellsnapshot](current/google_doc_snapshot.json), [letzte Kommentare](current/feedback_2026-11-29.json) und [Prüfprotokoll](current/verification.json)
+
+Die letzten zwei Kommentare sind umgesetzt: Ghana-Kontext als Einstieg und ein ausdrücklich vorläufiger Modellplan mit konkreten Robustheitsprüfungen. Die gründliche Google-Docs-Überarbeitung ist vollständig in LaTeX übernommen. Das PDF enthält fünf Seiten Haupttext, 15 Referenzen, Variablentabelle, Uni-Deckblatt und die unveränderte, nicht unterschriebene Erklärung.
+
+V1–V4 und die ursprünglichen Overleaf-Vorlagen bleiben als Archiv erhalten. Die folgenden historischen V2-Notizen beschreiben ausdrücklich NICHT den aktuellen Stand. Insbesondere ist die damalige Umdeutung von sust_participation als aktuelle Praxis überholt: Das Item fragt nach früherer Teilnahme an nachhaltigen Landwirtschaftsprojekten. Agroforestry bleibt separat; GPS beschreibt überwiegend Intervieworte in Dörfern. Die aktuelle Fassung enthält keine gelben Leerstellen.
+
+[Analyse-Backlog](02_working_materials/ANALYSIS_BACKLOG.md): spätere Inferenz, Kartenprüfung und Multiple Testing. Rohdaten und individuelle Koordinaten wurden nicht hinzugefügt. Kommentare bleiben als Nachweis bestehen; es wurden keine Antworten versendet.
+
+## Historisches Archiv: Organisation und Stand der V2
 
 | Bereich | Inhalt |
 |---|---|
@@ -25,13 +35,13 @@ Stand: 21. November 2026.
 
 Bibliothek, Sheet und alte Gliederung sind hier verlinkt, nicht verschoben: Der Connector lehnte die Elternordneränderung mit `cannotAddParent` ab. Es wurden keine Duplikate des aktiven Sheets angelegt.
 
-## Was V2 klärt — und was offen bleibt
+## Historische V2-Einschätzung (durch aktuellen Fragebogenabgleich überholt)
 
 V2 ersetzt die unbelegte Programmteilnahme durch selbstberichtete landwirtschaftliche Praktiken, begrenzt das Einkommensziel auf Cashew-Abhängigkeit und trennt Kredit von Investition und Mining-Einnahmen. Literaturbefunde, mögliche Kanäle und eigene Hypothesen sind getrennt. H1 und H2 enthalten Richtungsannahmen, die die Literatur nicht als allgemeingültig beweist; frühere explorative Analysen sind offenzulegen.
 
 Offen bleiben der verbindliche Itemwortlaut, Kodierung/Skalen, Referenzzeiträume, genaue Praxisdefinition, Koordinatenart, finales Analysestichproben-N und die fachliche Geodatenvalidierung. Direkte Evidenz für Mining-Einkommen als Ursache einer konkret abgefragten nachhaltigen Praxis fehlt. Diese Grenzen werden ausdrücklich benannt.
 
-## Repo-Synchronisation
+## Historische Repo-Synchronisation der V2
 
 Lokaler Ordner: `research/research_proposal/` im Repository `BA_Thesis_SmallMinesDS`.
 

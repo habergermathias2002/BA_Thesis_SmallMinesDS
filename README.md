@@ -11,6 +11,10 @@ Paper: [Journal](https://ieeexplore.ieee.org/document/10982207) (DOI: 10.1109/LG
 
 
 
+## Research proposal
+
+The current Ghana cashew/mining research proposal is in [research/research_proposal/current/](research/research_proposal/current/README.md), including the text, LaTeX source, compiled PDF and Overleaf package.
+
 ## Updates
 ``Jan. 10, 2025`` The first version of SmallMinesDS is available on [HuggingFace](https://huggingface.co/datasets/ellaampy/SmallMinesDS)
 

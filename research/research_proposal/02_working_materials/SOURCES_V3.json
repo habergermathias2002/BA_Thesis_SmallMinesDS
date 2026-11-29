@@ -1,0 +1,150 @@
+[
+  {
+    "key": "aragon2016",
+    "v2_id": "V2-02",
+    "canonical_id": "E01",
+    "apa_reference": "Aragón, F. M., & Rud, J. P. (2016). Polluting industries and agricultural productivity: Evidence from mining in Ghana. *The Economic Journal, 126*(597), 1980–2011. https://doi.org/10.1111/ecoj.12244",
+    "url": "https://doi.org/10.1111/ecoj.12244",
+    "role": "Peer-reviewed research / measurement",
+    "verification": "Canonical bibliography and existing verification; targeted text or abstract checked",
+    "note": "See main LITERATURE_NOTES.md for reading status; no claim of complete full-text review."
+  },
+  {
+    "key": "baffour2025",
+    "v2_id": "V2-03",
+    "canonical_id": "E27",
+    "apa_reference": "Baffour-Ata, F., Guodaar, L., Atiah, W. A., & Larbi, R. N. M. (2025). Adoption of climate-smart agriculture among smallholder cashew farmers in Jaman North, Ghana: Interventions, determinants, and barriers. *World Development Sustainability, 7*, Article 100256. https://doi.org/10.1016/j.wds.2025.100256",
+    "url": "https://doi.org/10.1016/j.wds.2025.100256",
+    "role": "Peer-reviewed research / measurement",
+    "verification": "Canonical bibliography and existing verification; targeted text or abstract checked",
+    "note": "See main LITERATURE_NOTES.md for reading status; no claim of complete full-text review."
+  },
+  {
+    "key": "barrett2001",
+    "v2_id": "V2-04",
+    "canonical_id": "E24",
+    "apa_reference": "Barrett, C. B., Reardon, T., & Webb, P. (2001). Nonfarm income diversification and household livelihood strategies in rural Africa: Concepts, dynamics, and policy implications. *Food Policy, 26*(4), 315–331. https://doi.org/10.1016/S0306-9192(01)00014-8",
+    "url": "https://doi.org/10.1016/S0306-9192(01)00014-8",
+    "role": "Peer-reviewed research / measurement",
+    "verification": "Canonical bibliography and existing verification; targeted text or abstract checked",
+    "note": "See main LITERATURE_NOTES.md for reading status; no claim of complete full-text review."
+  },
+  {
+    "key": "audit2021",
+    "v2_id": "V2-07",
+    "canonical_id": "",
+    "apa_reference": "Ghana Audit Service. (2021). *Performance audit report of the Auditor-General on regulating reclamation activities at small-scale mining sites*. https://audit.gov.gh/files/audit_reports/Performance_Audit_Report_of_the_Auditor-General_on_Regulating_Reclamation_Activities_at_Small-Scale_Mining_Sites.pdf",
+    "url": "https://audit.gov.gh/files/audit_reports/Performance_Audit_Report_of_the_Auditor-General_on_Regulating_Reclamation_Activities_at_Small-Scale_Mining_Sites.pdf",
+    "role": "institutional_context",
+    "verification": "Official audit, 2021, inspected",
+    "note": "Historical reclamation-enforcement findings; not current site legality."
+  },
+  {
+    "key": "chamber2025",
+    "v2_id": "V2-08",
+    "canonical_id": "",
+    "apa_reference": "Ghana Chamber of Mines. (2025). *Annual report 2024*. https://ghanachamberofmines.org/storage/2025/06/Annual-Report-2024-performance.pdf",
+    "url": "https://ghanachamberofmines.org/storage/2025/06/Annual-Report-2024-performance.pdf",
+    "role": "sector_context",
+    "verification": "Official 2024 annual report published 2025 inspected",
+    "note": "39.4 percent is small-scale attributable output, using licensed exports proxy; not illegal mining share."
+  },
+  {
+    "key": "goldstein2008",
+    "v2_id": "V2-10",
+    "canonical_id": "E05",
+    "apa_reference": "Goldstein, M., & Udry, C. (2008). The profits of power: Land rights and agricultural investment in Ghana. *Journal of Political Economy, 116*(6), 981–1022. https://doi.org/10.1086/595561",
+    "url": "https://doi.org/10.1086/595561",
+    "role": "Peer-reviewed research / measurement",
+    "verification": "Canonical bibliography and existing verification; targeted text or abstract checked",
+    "note": "See main LITERATURE_NOTES.md for reading status; no claim of complete full-text review."
+  },
+  {
+    "key": "hashmiu2022",
+    "v2_id": "V2-11",
+    "canonical_id": "E25",
+    "apa_reference": "Hashmiu, I., Agbenyega, O., & Dawoe, E. (2022). Determinants of crop choice decisions under risk: A case study on the revival of cocoa farming in the forest-savannah transition zone of Ghana. *Land Use Policy, 114*, Article 105958. https://doi.org/10.1016/j.landusepol.2021.105958",
+    "url": "https://doi.org/10.1016/j.landusepol.2021.105958",
+    "role": "Peer-reviewed research / measurement",
+    "verification": "Canonical bibliography and existing verification; targeted text or abstract checked",
+    "note": "See main LITERATURE_NOTES.md for reading status; no claim of complete full-text review."
+  },
+  {
+    "key": "hilson2016",
+    "v2_id": "V2-12",
+    "canonical_id": "E29",
+    "apa_reference": "Hilson, G. (2016). Farming, small-scale mining and rural livelihoods in Sub-Saharan Africa: A critical overview. *The Extractive Industries and Society, 3*(2), 547–563. https://doi.org/10.1016/j.exis.2016.02.003",
+    "url": "https://doi.org/10.1016/j.exis.2016.02.003",
+    "role": "Peer-reviewed research / measurement",
+    "verification": "Canonical bibliography and existing verification; targeted text or abstract checked",
+    "note": "See main LITERATURE_NOTES.md for reading status; no claim of complete full-text review."
+  },
+  {
+    "key": "hilson2012",
+    "v2_id": "V2-13",
+    "canonical_id": "E30",
+    "apa_reference": "Hilson, G., & Garforth, C. (2012). “Agricultural poverty” and the expansion of artisanal mining in Sub-Saharan Africa: Experiences from Southwest Mali and Southeast Ghana. *Population Research and Policy Review, 31*(3), 435–464. https://doi.org/10.1007/s11113-012-9229-6",
+    "url": "https://doi.org/10.1007/s11113-012-9229-6",
+    "role": "Peer-reviewed research / measurement",
+    "verification": "Canonical bibliography and existing verification; targeted text or abstract checked",
+    "note": "See main LITERATURE_NOTES.md for reading status; no claim of complete full-text review."
+  },
+  {
+    "key": "jaeckel",
+    "v2_id": "V2-14",
+    "canonical_id": "",
+    "apa_reference": "Jäckel, F., Canessa, C., Obour, P. B., & Venus, T. E. (n.d.). *Designing carbon payments for smallholders: Insights from a lab-in-the-field experiment* [Unpublished manuscript supplied by the author].",
+    "url": "",
+    "role": "fieldwork_and_writing_reference",
+    "verification": "User-supplied unpublished manuscript, pp.6–9 inspected",
+    "note": "Date not supplied; experiment exclusions and randomisation do not transfer to observational mining study."
+  },
+  {
+    "key": "karlan2014",
+    "v2_id": "V2-15",
+    "canonical_id": "E07",
+    "apa_reference": "Karlan, D., Osei, R., Osei-Akoto, I., & Udry, C. (2014). Agricultural decisions after relaxing credit and risk constraints. *The Quarterly Journal of Economics, 129*(2), 597–652. https://doi.org/10.1093/qje/qju002",
+    "url": "https://doi.org/10.1093/qje/qju002",
+    "role": "Peer-reviewed research / measurement",
+    "verification": "Canonical bibliography and existing verification; targeted text or abstract checked",
+    "note": "See main LITERATURE_NOTES.md for reading status; no claim of complete full-text review."
+  },
+  {
+    "key": "smallmines2025",
+    "v2_id": "V2-17",
+    "canonical_id": "D13",
+    "apa_reference": "Ofori-Ampofo, S., Zappacosta, A., Kuzu, R. S., Schauer, P., Willberg, M., & Zhu, X. X. (2025). SmallMinesDS: A multimodal dataset for mapping artisanal and small-scale gold mines. *IEEE Geoscience and Remote Sensing Letters, 22*, 1–5. https://doi.org/10.1109/LGRS.2025.3566356",
+    "url": "https://doi.org/10.1109/LGRS.2025.3566356",
+    "role": "Peer-reviewed research / measurement",
+    "verification": "Canonical bibliography and existing verification; targeted text or abstract checked",
+    "note": "See main LITERATURE_NOTES.md for reading status; no claim of complete full-text review."
+  },
+  {
+    "key": "ofosu2020",
+    "v2_id": "V2-18",
+    "canonical_id": "E11",
+    "apa_reference": "Ofosu, G., Dittmann, A., Sarpong, D., & Botchie, D. (2020). Socio-economic and environmental implications of artisanal and small-scale mining (ASM) on agriculture and livelihoods. *Environmental Science & Policy, 106*, 210–220. https://doi.org/10.1016/j.envsci.2020.02.005",
+    "url": "https://doi.org/10.1016/j.envsci.2020.02.005",
+    "role": "Peer-reviewed research / measurement",
+    "verification": "Canonical bibliography and existing verification; targeted text or abstract checked",
+    "note": "See main LITERATURE_NOTES.md for reading status; no claim of complete full-text review."
+  },
+  {
+    "key": "szwarcman2026",
+    "apa_reference": "Szwarcman, D., Roy, S., Fraccaro, P., Gíslason, Þ. E., Blumenstiel, B., Ghosal, R., de Oliveira, P. H., de Sousa Almeida, J. L., Sedona, R., Kang, Y., Chakraborty, S., Wang, S., Gomes, C., Kumar, A., Gaur, V., Truong, M., Godwin, D., Khallaghi, S., Lee, H., … Moreno, J. B. (2026). Prithvi-EO-2.0: A versatile multitemporal foundation model for Earth observation applications. *IEEE Transactions on Geoscience and Remote Sensing, 64*, 1–20. https://doi.org/10.1109/TGRS.2025.3642610",
+    "url": "https://doi.org/10.1109/TGRS.2025.3642610",
+    "role": "Foundation model provenance",
+    "verification": "Publisher page, official model card and Crossref metadata checked 2026-11-29; volume year 2026, online publication 2025. APA first 19 authors then final author.",
+    "note": "Describes pretrained model, not evidence of Bono mapping accuracy."
+  },
+  {
+    "key": "vashold2026",
+    "v2_id": "V2-19",
+    "canonical_id": "E35",
+    "apa_reference": "Vashold, L., Pirich, G., Heinze, M., & Kuschnig, N. (2026). Downstream impacts of mines on agriculture in Africa. *Journal of Development Economics, 179*, Article 103671. https://doi.org/10.1016/j.jdeveco.2025.103671",
+    "url": "https://doi.org/10.1016/j.jdeveco.2025.103671",
+    "role": "Peer-reviewed research / measurement",
+    "verification": "Canonical bibliography and existing verification; targeted text or abstract checked",
+    "note": "See main LITERATURE_NOTES.md for reading status; no claim of complete full-text review."
+  }
+]
