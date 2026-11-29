@@ -4,7 +4,7 @@
   "source_revision": "AHj4eMRtxjrN8JD7eQbteiVJ30fLXQ0qmBj0p25skN_CDn63uqeSaLdE9Ku8XGqoaCz0DvK34WASzFOo1fuTmFjeYvJqmq5p0n3KZia26Co",
   "source": "Google Docs after final two comments",
   "compiler": "Tectonic (XeTeX), successful compilation",
-  "pdf_pages": 11,
+  "pdf_pages": 9,
   "main_text_pdf_pages": [
     2,
     3,
@@ -14,31 +14,37 @@
   ],
   "main_text_page_count": 5,
   "reference_count": 15,
-  "table_count": 2,
-  "paragraphs_checked": 44,
-  "table_cells_checked": 30,
+  "table_count": 1,
+  "paragraphs_checked": 42,
+  "table_cells_checked": 14,
   "pdf_text_mismatches": [],
   "template_class_unchanged": true,
   "logo_unchanged": true,
   "equation_checked_visually": true,
-  "visual_review": "All pages reviewed; final German declaration and AI table checked after sharp-s compatibility fix. No clipping or overflowing tables.",
-  "compile_warnings": "Two underfull hbox warnings originate in the unchanged declaration/signature layout; no overfull boxes or missing glyphs.",
+  "visual_review": "Final appendix page inspected. All nine retained pages are text-identical to the corresponding pages of the previously reviewed 11-page PDF.",
+  "compile_warnings": "No warnings reported by Tectonic in the proposal-only build.",
   "original_comments_preserved": true,
   "data_or_regressions_changed": false,
-  "live_overleaf_uploaded": true,
+  "live_overleaf_uploaded": false,
   "sha256": {
-    "PROPOSAL.md": "4793beb1284c2558675a2ea6270886e82fd9b39ab3125647ff3305f66a06e412",
+    "PROPOSAL.md": "4ee690d2d1a16d4c985432b2ee054a711ef1cd0c89a32600a8ac1be7c73edcf0",
     "google_doc_snapshot.json": "00550b0d2c5751bda3e568267c2cc9ca62f13b505c2c3d21f2042dbb06d3994c",
-    "Research_Proposal.pdf": "d1902b95bae02c85f6d1efea460b6f00c1461444984e2877cd2b2d8b248ee901",
-    "Research_Proposal_Overleaf.zip": "cdf238009fde2d798d7d4d841927c7ea3df293383748638165da5a243af5e2cb",
-    "overleaf/thesis.tex": "c0b08a997fb7f6a10973cd6127ac96e3256d96b89ca7471ac3700a792846b5d8",
+    "Research_Proposal.pdf": "36f9a5263f5f4dd2bbcc5cfc51b5aa98fc18547575fa3862ef9705c22707d782",
+    "Research_Proposal_Overleaf.zip": "0d5cbbdddc1708a3cb174bbc2428fe5c0138c40fe143d620ceb118e6f17aa5b4",
+    "overleaf/thesis.tex": "cd46d1210d345b67a2f1183eb6900568fc04fd9122096eddc3a3f435b547ea83",
     "overleaf/references_apa.tex": "b7b9dc0f27f2d3682be9d9d2c1d47a4ebccefef8c24a1dac017afe3f5ec25072",
     "overleaf/references.bib": "e804ca1785155d3c118b293ae6096d2ca7eb5201b2cf3a044e545b0d7b5fd9a7",
     "overleaf/thesisclass.cls": "7e6991215557999cc5f5690937566974f4f6c48cfc71a9737dacd0537941bfb9",
     "overleaf/logos/UniPassau_logo.pdf": "0e0545c5774a4e09cb82f23886e7eca67e20c756b3b64884121245c1cf8da744"
   },
   "overleaf_project": "https://www.overleaf.com/project/6a6b1872aef573614a552632",
-  "overleaf_check": {
+  "whitespace_check": "Passed excluding byte-preserved upstream thesisclass.cls copies; their original trailing whitespace is retained.",
+  "excluded_from_proposal": [
+    "Eidesstattliche Erklärung",
+    "Dokumentation der KI-Nutzung"
+  ],
+  "preserved_for_thesis": "Full Google Docs snapshot, original class and archived versions; Google Doc unchanged.",
+  "previous_overleaf_check": {
     "files": [
       "thesis.tex",
       "references_apa.tex",
@@ -46,7 +52,7 @@
     ],
     "compile": "successful; 0 errors; 11 pages",
     "warning": "Original class typearea DIV calculated for nonstandard 11.94461pt font size; two underfull notices in the unsigned declaration.",
-    "verified_ui": "New Ghana opening visible in editor and compiled PDF; template cover retained."
-  },
-  "whitespace_check": "Passed excluding byte-preserved upstream thesisclass.cls copies; their original trailing whitespace is retained."
+    "verified_ui": "New Ghana opening visible in editor and compiled PDF; template cover retained.",
+    "scope": "Prior 11-page version, before section removal."
+  }
 }

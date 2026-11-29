@@ -14,6 +14,10 @@ SOURCE = ROOT.parent / '04_versions/v4/overleaf'
 OUT = ROOT / 'overleaf'
 DATA = json.loads((ROOT / 'google_doc_snapshot.json').read_text())
 BLOCKS = DATA['blocks']
+# The proposal stops after the measurement appendix. The full source snapshot
+# retains the declaration and AI-use record for the later thesis.
+BLOCKS = BLOCKS[:next(i for i, b in enumerate(BLOCKS)
+                     if b.get('text') == 'Eidesstattliche Erklärung')]
 OUT.mkdir(exist_ok=True)
 for asset in ['thesisclass.cls', 'logos/UniPassau_logo.pdf', 'references.bib']:
     dest = OUT / asset
@@ -63,7 +67,7 @@ def table(rows, widths):
     lines += [' & '.join(tex(c) for c in row) + r'\\\hline' for row in rows[1:]]
     return '\n'.join(lines + [r'\end{longtable}\endgroup'])
 
-# Markdown contains the complete document, including all table cells.
+# Markdown contains the proposal, including all measurement-table cells.
 md = []
 for block in BLOCKS:
     if block['kind'] == 'table':
@@ -77,7 +81,7 @@ for block in BLOCKS:
         md.extend([prefix + block['text'], ''])
 (ROOT / 'PROPOSAL.md').write_text('\n'.join(md))
 
-# Keep the author's university cover and unsigned declaration. Do not modify the class.
+# Keep the author's university cover. Do not modify the class.
 old = (SOURCE / 'thesis.tex').read_text()
 preamble = old[:old.index(r'\section{Introduction}')]
 preamble = preamble.replace(r'\documentclass{thesisclass}', r'\ifXeTeX\RequirePackage{newunicodechar}\newunicodechar{ß}{\ss{}}\fi' + '\n' + r'\documentclass{thesisclass}')

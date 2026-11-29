@@ -110,31 +110,3 @@ Question wording and codes are taken from the survey and choices sheets of the s
 | Separate practice and finance items | agroforestry records association of cashew with other tree species (Yes/No; survey row 384). credit_access asks whether the respondent currently receives money from credit sources; credit_type includes loans, grants and other funds (survey rows 343–344). These items will be distinguished from project participation and from a direct measure of investment. |
 | Adjustment variables | Age, gender, education, number of cashew plots, land ownership and farming experience. Coding and transformations will be documented against the questionnaire. Models omitting landholding controls and treating education categorically will assess sensitivity. |
 | Interview location and mining exposure | int_GPS: “Geographics of the interview”, automatically recorded (usually in villages). galamsey_area_5km_ha and galamsey_area_20km_ha measure mapped hectares within 5 and 20 km. dist_to_galamsey_km and dist_to_galamsey_min50px_km measure nearest-footprint distance, the latter restricting footprints to at least 50 pixels (0.5 ha). Measures refer to the interview environment; individual farm plots are not located by these coordinates. |
-
-## Eidesstattliche Erklärung
-
-Ich versichere hiermit wahrheitsgemäß, die Arbeit selbstständig verfasst und keine anderen als die angegebenen Quellen und Hilfsmittel benutzt, die wörtlich oder inhaltlich übernommenen Stellen als solche kenntlich gemacht und die Satzung der Universität Passau zur Sicherung guter wissenschaftlicher Praxis in der jeweils gültigen Fassung beachtet zu haben. Die Arbeit ist weder von mir noch von einer anderen Person an der Universität Passau oder an einer anderen Hochschule zur Erlangung eines akademischen Grades bereits eingereicht worden. Außerdem erkläre ich, dass ich der Universität ein einfaches Nutzungsrecht zum Zwecke der Überprüfung mittels einer Plagiatssoftware in anonymisierter Form einräume.
-
-Passau, den 29.11.2026 ____________________
-
-Mathias Haberger
-
-Ich versichere hiermit wahrheitsgemäß, dass
-
-☐ die Arbeit ohne Zuhilfenahme von ChatGPT oder anderen generativen KI-Werkzeugen erstellt wurde, oder
-
-☐ ich in der nachfolgenden Tabelle vollständig dokumentiert habe, wie solche Systeme bei der Entwicklung der Arbeit verwendet wurden.
-
-Passau, den 29.11.2026 ____________________
-
-Mathias Haberger
-
-## Dokumentation der KI-Nutzung
-
-Die folgende Übersicht dokumentiert die Unterstützung bei der Erstellung dieses Research Proposals. Die Erklärung auf der vorangehenden Seite ist nicht unterschrieben; die abschließende Prüfung und Bestätigung liegt beim Autor.
-
-| Bereich | Werkzeug | Aufgaben | Umgang mit dem Output |
-| --- | --- | --- | --- |
-| Literatur und Hypothesen | OpenAI Codex | Zusammenfassungen von Literatur | Identifikation potenziell relevanter Quellen in Literaturverzeichnissen verwendeter Quellen |
-| Text und Methodik | OpenAI Codex | Sprachliche Überarbeitung |  |
-| Formatierung | OpenAI Codex | Erstellung von Word- und LaTeX-Dateien, Übernahme der Vorlage und Prüfung der Darstellung. | Quelldateien lokal gespeichert, PDF geprüft und in Overleaf übertragen. |

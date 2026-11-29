@@ -2,7 +2,7 @@
 
 Main file: `thesis.tex`. Compiler: **pdfLaTeX**. The original `thesisclass.cls` and university logo are unchanged.
 
-The proposal includes the cover, five main-text pages, APA references, measurement appendix, unsigned declaration and author-reviewed AI-use table.
+The proposal includes the cover, five main-text pages, APA references and measurement appendix (nine pages total). Declaration and AI-use documentation are reserved for the thesis and omitted here.
 
 Source: https://docs.google.com/document/d/1KpYCgBZReprv78k08cLgBkRuRVMPcb7JqUijOg6U4Fo/edit
 
