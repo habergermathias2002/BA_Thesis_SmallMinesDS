@@ -2,7 +2,12 @@
 
 **A Geospatial Assessment of Artisanal and Small-Scale Gold Mining Exposure and Its Associations with Smallholder Farmers in Ghana**
 
-Stand: 29. November 2026. Aktuelle Fassung: **[current/](current/README.md)**.
+> **Status (30.12.2026): Research Proposal ABGESCHLOSSEN & GENEHMIGT — Übergang in die Hauptphase.**
+> - **Abschluss- & Ergebnisprotokoll:** [05_closure_and_approval/PROPOSAL_CLOSURE_RESULT_2026-12-30.md](05_closure_and_approval/PROPOSAL_CLOSURE_RESULT_2026-12-30.md) · [Drive `05_Closure_and_Approval_2026-12-30`](https://drive.google.com/drive/folders/17gUhS8KeS8Twd9XVBNPQ1puSsXkboRs_) *(enthält auch Zulassungsantrag & E-Mail-Verläufe; diese liegen aus Datenschutzgründen nur im Drive)*
+> - **Hauptphase Bachelorarbeit (neu):** [Entscheidungslog](../00_ENTSCHEIDUNGSLOG_BA_THESIS.md) · [Drive `05_BA_Thesis`](https://drive.google.com/drive/folders/1MzcNy6fwFvWB6N10yFukX6DB7TA4qeX9) · [To-Do & Roadmap Sheet](https://docs.google.com/spreadsheets/d/1S_McrpNsF7FuKQEhnGT7bsAL8GC9kJ017ogZWy0wyM8/edit)
+> - **Finale Model-Checkpoints:** [Drive `04_Model_Checkpoints`](https://drive.google.com/drive/folders/1EjWowZOuFPE63QAL_pBQU3JiTkUeEMG1) *(lokal: `models/`, veraltete Colab-Checkpoints unter `models/legacy/`)*
+
+Eingereichte Proposal-Fassung (Stand 29. November 2026): **[current/](current/README.md)**.
 
 - [Google Doc nach abschließendem Feedback](https://docs.google.com/document/d/1KpYCgBZReprv78k08cLgBkRuRVMPcb7JqUijOg6U4Fo/edit)
 - [Vollständiger Text](current/PROPOSAL.md), [PDF aus LaTeX](current/Research_Proposal.pdf), [LaTeX-Quellen](current/overleaf/thesis.tex) und [Overleaf-Paket](current/Research_Proposal_Overleaf.zip)

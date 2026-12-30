@@ -1,8 +1,14 @@
-# Bioeconomics research proposal workspace
+# Bioeconomics research & bachelor thesis workspace
 
 **Current title:** A Geospatial Assessment of Artisanal and Small-Scale Gold Mining Exposure and Its Associations with Smallholder Farmers in Ghana
 
-Current version: **29 November 2026 — final Google Docs comments incorporated**.
+> **Status (30 December 2026): Research Proposal APPROVED & CLOSED — Main Thesis Execution Phase Started.**
+> - **Main Thesis Decision Log:** [00_ENTSCHEIDUNGSLOG_BA_THESIS.md](00_ENTSCHEIDUNGSLOG_BA_THESIS.md) · [Drive Folder `05_BA_Thesis`](https://drive.google.com/drive/folders/1MzcNy6fwFvWB6N10yFukX6DB7TA4qeX9)
+> - **Chronological To-Do & Roadmap Sheet:** [01_BA_Thesis_ToDo_und_Roadmap](https://docs.google.com/spreadsheets/d/1S_McrpNsF7FuKQEhnGT7bsAL8GC9kJ017ogZWy0wyM8/edit)
+> - **Proposal Closure & Supervisor Call Result:** [PROPOSAL_CLOSURE_RESULT_2026-12-30.md](research_proposal/05_closure_and_approval/PROPOSAL_CLOSURE_RESULT_2026-12-30.md) · [Drive `05_Closure_and_Approval_2026-12-30`](https://drive.google.com/drive/folders/17gUhS8KeS8Twd9XVBNPQ1puSsXkboRs_)
+> - **Final Model Checkpoints:** [Drive `04_Model_Checkpoints`](https://drive.google.com/drive/folders/1EjWowZOuFPE63QAL_pBQU3JiTkUeEMG1) (local: `models/`, legacy archived under `models/legacy/`)
+
+Final submitted proposal version: **29 November 2026 — final Google Docs comments incorporated**.
 
 - [Current proposal and deliverables](research_proposal/current/README.md)
 - [Proposal text](research_proposal/current/PROPOSAL.md)
